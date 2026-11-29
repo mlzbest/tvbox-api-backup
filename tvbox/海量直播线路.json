@@ -68,7 +68,7 @@
     },
     {
       "name": "🍿咪咕TV直播",
-      "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA",
+      "url": "http://8.137.121.66:20241",
       "ua": "",
       "source": "裤佬线路"
     },
@@ -409,12 +409,6 @@
       "source": "俊宇"
     },
     {
-      "name": "develop2021线",
-      "url": "https://ztha.top/TVBox/lib/interface.txt",
-      "ua": "",
-      "source": "挺好"
-    },
-    {
       "name": "Kimentanm2线",
       "url": "https://ztha.top/TVBox/lib/iptv.m3u",
       "ua": "",
@@ -433,18 +427,6 @@
       "source": "挺好"
     },
     {
-      "name": "范明明（需开启V6网络）",
-      "url": "https://ztha.top/TVBox/lib/3d75a78a0fc7ede372c03598d6d10367.m3u",
-      "ua": "",
-      "source": "挺好"
-    },
-    {
-      "name": "世界杯",
-      "url": "https://ztha.top/TVBox/lib/fwc.m3u",
-      "ua": "",
-      "source": "挺好"
-    },
-    {
       "name": "虎牙一起看1线",
       "url": "https://ztha.top/TVBox/lib/huyayqk.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
@@ -457,19 +439,13 @@
       "source": "挺好"
     },
     {
-      "name": "B站直播1线",
-      "url": "https://ztha.top/TVBox/lib/bililive.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "挺好"
-    },
-    {
       "name": "YY轮播1线",
       "url": "https://ztha.top/TVBox/lib/yylunbo.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "挺好"
     },
     {
-      "name": "范明明（需开启V6网络）1线",
+      "name": "范明明（需开启V6网络）",
       "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
       "ua": "",
       "source": "宝盒"
@@ -487,7 +463,7 @@
       "source": "宝盒"
     },
     {
-      "name": "B站直播2线",
+      "name": "B站直播1线",
       "url": "https://file.icve.com.cn/file_doc/220/1003/370FAE41BD301F89BA1FCD6FDB8D5BD6.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "宝盒"
@@ -554,7 +530,7 @@
     },
     {
       "name": "夜空1",
-      "url": "https://pan.29o.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt",
+      "url": "https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt",
       "ua": "",
       "source": "哈吉米"
     },
@@ -623,6 +599,42 @@
       "url": "http://iptv.4666888.xyz/FYTV.m3u",
       "ua": "okhttp/3",
       "source": "星微Vip"
+    },
+    {
+      "name": "夜空11线",
+      "url": "https://pan.29o.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt",
+      "ua": "",
+      "source": "海量直播聚合接口"
+    },
+    {
+      "name": "develop2021线",
+      "url": "https://ztha.top/TVBox/lib/interface.txt",
+      "ua": "",
+      "source": "海量直播聚合接口"
+    },
+    {
+      "name": "范明明（需开启V6网络）1线",
+      "url": "https://ztha.top/TVBox/lib/3d75a78a0fc7ede372c03598d6d10367.m3u",
+      "ua": "",
+      "source": "海量直播聚合接口"
+    },
+    {
+      "name": "世界杯",
+      "url": "https://ztha.top/TVBox/lib/fwc.m3u",
+      "ua": "",
+      "source": "海量直播聚合接口"
+    },
+    {
+      "name": "B站直播2线",
+      "url": "https://ztha.top/TVBox/lib/bililive.m3u",
+      "ua": "okHttp/Mod-1.5.0.0",
+      "source": "海量直播聚合接口"
+    },
+    {
+      "name": "🍿咪咕TV直播1线",
+      "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA",
+      "ua": "",
+      "source": "海量直播聚合接口"
     },
     {
       "name": "👖裤佬YY直播",
