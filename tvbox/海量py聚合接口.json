@@ -1526,6 +1526,15 @@
     },
     {
       "key": "13",
+      "name": "👖MV",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/192d420e.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "14",
       "name": "👖4k",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/af676592.py",
@@ -1534,19 +1543,10 @@
       "filterable": 1
     },
     {
-      "key": "14",
+      "key": "15",
       "name": "👖APP",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/77cec76a.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "15",
-      "name": "👖PY",
-      "type": 3,
-      "api": "https://jsnz.pages.dev/f/e1aeef83.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1562,9 +1562,9 @@
     },
     {
       "key": "21",
-      "name": "👖API",
+      "name": "👖FM",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/cf616b2f.py",
+      "api": "https://jsnz.pages.dev/f/cec31b11.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1580,9 +1580,9 @@
     },
     {
       "key": "24",
-      "name": "👖有声",
+      "name": "👖听书",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/e126d1e4.py",
+      "api": "https://jsnz.pages.dev/f/d44dd2cf.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1682,6 +1682,96 @@
       "name": "☀呱子🔹备用",
       "type": 3,
       "api": "https://7337.kstore.vip/xw/py/瓜子.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "盘库",
+      "name": "盘库",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/42c2170121ea4d0ce07e0d3dfc4d09d6.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "看客",
+      "name": "看客",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/5791f643190c0b70cea7eb7845256738.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "爱影视",
+      "name": "爱影视",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/efe726ad69c79898714773fc6ab499af.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "咖咖",
+      "name": "咖咖",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/481d3eb6170b5e29e6c76306a744874a.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "小影",
+      "name": "小影",
+      "type": 3,
+      "api": "https://meow.668yun.top/api/s/2lGDZxxFqkZsYd8Go7pIZO0FMnZgtU4L/小影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "动漫",
+      "name": "动漫",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/37a8852cebefc099a91b65fcccb5a375.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "爪子",
+      "name": "☀爪子🔹秒播",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/爪子.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "16",
+      "name": "👖PY",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/e1aeef83.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "22",
+      "name": "👖API",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/cf616b2f.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "25",
+      "name": "👖有声",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/e126d1e4.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
