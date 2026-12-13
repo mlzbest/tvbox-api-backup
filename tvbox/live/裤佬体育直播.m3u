@@ -3,143 +3,215 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️TG频道@stymei",☁️官网jsnzkpg.com
 https://txmov2.a.kwimgs.com/upic/2026/10/14/14/BMjAyNjEwMTQxNDQzMTZfNDI0MDI5NTBfMjEyMTU4NDQ3NDA2XzFfMw==_b_Bb05c2aefdd05533532a50f686c56208c.mp4
-#EXTINF:-1 tvg-id="L44" tvg-name="乌兹超 特尔梅兹 vs 塔什干莫比乌兹 - 直播44" tvg-logo="https://cdn.sportnanoapi.com/football/team/eb2ec2a178c9c75696459e5a9c6779d7.png" group-title="乌兹超",乌兹超 特尔梅兹 vs 塔什干莫比乌兹 - 直播44
-https://hello.ooo0ooo.top/live/4678200.m3u8
-#EXTINF:-1 tvg-id="L208" tvg-name="乌兹超 特尔梅兹 vs 塔什干莫比乌兹 - 原声4" tvg-logo="https://cdn.sportnanoapi.com/football/team/eb2ec2a178c9c75696459e5a9c6779d7.png" group-title="乌兹超",乌兹超 特尔梅兹 vs 塔什干莫比乌兹 - 原声4
-https://pul-tenm.gkykp.com/live/sd-1-4678200.m3u8?txSecret=1fce3c5784d3e7f0f383c131cd95cdac&txTime=6B1E6BB1
-#EXTINF:-1 tvg-id="L1" tvg-name="印尼甲 马都拉联 vs 伊森穆朗 - 直播1" tvg-logo="https://cdn.sportnanoapi.com/football/team/320ff18ba51acdf34c92311dec8186a7.png" group-title="印尼甲",印尼甲 马都拉联 vs 伊森穆朗 - 直播1
-https://hello.ooo0ooo.top/live/4614453.m3u8
-#EXTINF:-1 tvg-id="L210" tvg-name="印尼甲 马都拉联 vs 伊森穆朗 - 原声6" tvg-logo="https://cdn.sportnanoapi.com/football/team/320ff18ba51acdf34c92311dec8186a7.png" group-title="印尼甲",印尼甲 马都拉联 vs 伊森穆朗 - 原声6
-https://pul-tenm.gkykp.com/live/sd-1-4614453.m3u8?txSecret=2a5054a42b156f6e81be45c88557eee8&txTime=6B1E5D29
-#EXTINF:-1 tvg-id="L53" tvg-name="日女甲 三菱电机女篮 vs 东京羽田酷猫女篮 - 直播53" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/95aab05e91b5fca2880f0d04c7b43b15.png" group-title="日女甲",日女甲 三菱电机女篮 vs 东京羽田酷猫女篮 - 直播53
-https://hello.ooo0ooo.top/live/3962663.m3u8
-#EXTINF:-1 tvg-id="L209" tvg-name="日女甲 三菱电机女篮 vs 东京羽田酷猫女篮 - 原声5" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/95aab05e91b5fca2880f0d04c7b43b15.png" group-title="日女甲",日女甲 三菱电机女篮 vs 东京羽田酷猫女篮 - 原声5
-https://pul-tenm.gkykp.com/live/sd-2-3962663.m3u8?txSecret=e461a0ca70f5f62d69fc8fadadb23408&txTime=6B1E4BD1
-#EXTINF:-1 tvg-id="L56" tvg-name="日女甲 日立美洲狮女篮 vs 丰田阳光女篮 - 直播56" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/bad75919cdda442884b16a9ac990dc42.png" group-title="日女甲",日女甲 日立美洲狮女篮 vs 丰田阳光女篮 - 直播56
-https://hello.ooo0ooo.top/live/3929807.m3u8
-#EXTINF:-1 tvg-id="L219" tvg-name="日女甲 日立美洲狮女篮 vs 丰田阳光女篮 - 原声15" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/bad75919cdda442884b16a9ac990dc42.png" group-title="日女甲",日女甲 日立美洲狮女篮 vs 丰田阳光女篮 - 原声15
-https://pul-tenm.gkykp.com/live/sd-2-3929807.m3u8?txSecret=f60fd252e74aa63e8c65c8d326a5e169&txTime=6B1E6BB1
-#EXTINF:-1 tvg-id="L29" tvg-name="日篮B1 东京电击 vs 北海道风神 - 直播29" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/89b38d35baabff51bf0bee892f9df289.png" group-title="日篮B1",日篮B1 东京电击 vs 北海道风神 - 直播29
-https://hello.ooo0ooo.top/live/3935456.m3u8
-#EXTINF:-1 tvg-id="L205" tvg-name="日篮B1 东京电击 vs 北海道风神 - 原声1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/89b38d35baabff51bf0bee892f9df289.png" group-title="日篮B1",日篮B1 东京电击 vs 北海道风神 - 原声1
-https://pul-tenm.gkykp.com/live/sd-2-3935456.m3u8?txSecret=ed0012db38109a45c3323db6f8c126de&txTime=6B1E6B38
-#EXTINF:-1 tvg-id="L57" tvg-name="日篮B1 广岛蜻蜓 vs 三河海马 - 直播57" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/24080d2818e83e2d82c7a72f02db0ace.png" group-title="日篮B1",日篮B1 广岛蜻蜓 vs 三河海马 - 直播57
-https://hello.ooo0ooo.top/live/3935306.m3u8
-#EXTINF:-1 tvg-id="L211" tvg-name="日篮B1 广岛蜻蜓 vs 三河海马 - 原声7" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/24080d2818e83e2d82c7a72f02db0ace.png" group-title="日篮B1",日篮B1 广岛蜻蜓 vs 三河海马 - 原声7
-https://pul-tenm.gkykp.com/live/sd-2-3935306.m3u8?txSecret=024f18980cd7ccd0a03a077d6a0de010&txTime=6B1E6BB1
-#EXTINF:-1 tvg-id="L55" tvg-name="澳NBL 墨尔本联 vs 塔斯马尼亚跳伞蚁 - 直播55" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1378fd08dd9c93b8b32faec38114cc24.png" group-title="澳NBL",澳NBL 墨尔本联 vs 塔斯马尼亚跳伞蚁 - 直播55
-https://hello.ooo0ooo.top/live/3925935.m3u8
-#EXTINF:-1 tvg-id="L216" tvg-name="澳NBL 墨尔本联 vs 塔斯马尼亚跳伞蚁 - 原声12" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1378fd08dd9c93b8b32faec38114cc24.png" group-title="澳NBL",澳NBL 墨尔本联 vs 塔斯马尼亚跳伞蚁 - 原声12
-https://pul-tenm.gkykp.com/live/sd-2-3925935.m3u8?txSecret=4d887b1edd8c9fab04d109600dcc2b1b&txTime=6B1E6BB1
-#EXTINF:-1 tvg-id="L4" tvg-name="澳女联 珀斯光荣女足 vs 墨尔本城女足 - 直播4" tvg-logo="https://cdn.sportnanoapi.com/football/team/bb0af557092493a7ef9f5f3f0590e13b.png" group-title="澳女联",澳女联 珀斯光荣女足 vs 墨尔本城女足 - 直播4
-https://hello.ooo0ooo.top/live/4625702.m3u8
-#EXTINF:-1 tvg-id="L217" tvg-name="澳女联 珀斯光荣女足 vs 墨尔本城女足 - 原声13" tvg-logo="https://cdn.sportnanoapi.com/football/team/bb0af557092493a7ef9f5f3f0590e13b.png" group-title="澳女联",澳女联 珀斯光荣女足 vs 墨尔本城女足 - 原声13
-https://pul-tenm.gkykp.com/live/sd-1-4625702.m3u8?txSecret=95b4f1016831fef426335dd17dd6a33a&txTime=6B1E6BB1
-#EXTINF:-1 tvg-id="L2" tvg-name="澳超 墨尔本胜利 vs 纽卡斯尔喷气机 - 直播2" tvg-logo="https://cdn.sportnanoapi.com/football/team/c540f8f279c09a2a3df1cbbfe82d7184.png" group-title="澳超",澳超 墨尔本胜利 vs 纽卡斯尔喷气机 - 直播2
-https://hello.ooo0ooo.top/live/4590384.m3u8
-#EXTINF:-1 tvg-id="L207" tvg-name="澳超 墨尔本胜利 vs 纽卡斯尔喷气机 - 原声3" tvg-logo="https://cdn.sportnanoapi.com/football/team/c540f8f279c09a2a3df1cbbfe82d7184.png" group-title="澳超",澳超 墨尔本胜利 vs 纽卡斯尔喷气机 - 原声3
-https://pul-tenm.gkykp.com/live/hd-en-1-4590384.m3u8?txSecret=4d5dbad31da123890856d5502617f6f1&txTime=6B1E6BB1
-#EXTINF:-1 tvg-id="L37" tvg-name="缅甸联 雅丹纳博 vs 实皆联 - 直播37" tvg-logo="https://cdn.sportnanoapi.com/football/team/d1bba4fe3e0e715cf55d89f74aa65bd2.png" group-title="缅甸联",缅甸联 雅丹纳博 vs 实皆联 - 直播37
-https://hello.ooo0ooo.top/live/4640997.m3u8
-#EXTINF:-1 tvg-id="L214" tvg-name="缅甸联 雅丹纳博 vs 实皆联 - 原声10" tvg-logo="https://cdn.sportnanoapi.com/football/team/d1bba4fe3e0e715cf55d89f74aa65bd2.png" group-title="缅甸联",缅甸联 雅丹纳博 vs 实皆联 - 原声10
-https://pul-tenm.gkykp.com/live/sd-1-4640997.m3u8?txSecret=f150487a2e91f729e922190610914133&txTime=6B1E6BB1
-#EXTINF:-1 tvg-id="L3" tvg-name="马来超 槟城 vs 柔佛新山 - 直播3" tvg-logo="https://cdn.sportnanoapi.com/football/team/66b3836d1ca52c4aa07cecac8ae89f35.png" group-title="马来超",马来超 槟城 vs 柔佛新山 - 直播3
-https://hello.ooo0ooo.top/live/4598773.m3u8
-#EXTINF:-1 tvg-id="L218" tvg-name="马来超 槟城 vs 柔佛新山 - 原声14" tvg-logo="https://cdn.sportnanoapi.com/football/team/66b3836d1ca52c4aa07cecac8ae89f35.png" group-title="马来超",马来超 槟城 vs 柔佛新山 - 原声14
-https://pul-tenm.gkykp.com/live/sd-1-4598773.m3u8?txSecret=421fe76b7c2f0a76c04585e0c91cb8d2&txTime=6B1E6BB1
-#EXTINF:-1 tvg-id="R51991_0" tvg-name="12-12 15:00 韩女甲 新韩银行大鸟女篮 vs BNK釜山萨姆女篮 (64-71) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/05f159d631f26c2eacca1c5f668c5902.png" group-title="赛事回放",12-12 15:00 韩女甲 新韩银行大鸟女篮 vs BNK釜山萨姆女篮 (64-71) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/92f042d95001834832063841903/playlist_eof.m3u8?t=6b1d5ffc&us=43fc3ac8df&sign=12cea196e21acca840b53bc49933ea7f
-#EXTINF:-1 tvg-id="R51815_0" tvg-name="12-12 15:00 香港超 大埔 vs 理文 (0-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/df5e92ce4493d63214e8036ad15c1915.png" group-title="赛事回放",12-12 15:00 香港超 大埔 vs 理文 (0-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3db0afcc5001834832014605050/playlist_eof.m3u8?t=6b1d6069&us=cf5dc53d9a&sign=d9efab8b8d5ef604f6f95254cf0455e5
-#EXTINF:-1 tvg-id="R51814_0" tvg-name="12-12 15:00 香港超 北区 vs 东区 (3-3) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/13a16c993e82e2185b2d869cf5aa0973.png" group-title="赛事回放",12-12 15:00 香港超 北区 vs 东区 (3-3) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a4a4f1a75001834832053787909/playlist_eof.m3u8?t=6b1d6051&us=ea7dd562fd&sign=cfc8cd06abc88279b8062eff94365f8a
-#EXTINF:-1 tvg-id="R51746_0" tvg-name="12-12 15:00 日职联 大阪钢巴 vs 东京绿茵 (1-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/91008a96b5de8c75376d17057f89890e.png" group-title="赛事回放",12-12 15:00 日职联 大阪钢巴 vs 东京绿茵 (1-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d6efba375001834832064490504/playlist_eof.m3u8?t=6b1d60f0&us=97b79b6cae&sign=e854b35a889efc71e47a9cc147f23bf3
-#EXTINF:-1 tvg-id="R51746_0" tvg-name="12-12 15:00 日职联 大阪钢巴 vs 东京绿茵 (1-0) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/football/team/91008a96b5de8c75376d17057f89890e.png" group-title="赛事回放",12-12 15:00 日职联 大阪钢巴 vs 东京绿茵 (1-0) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3e2ed79c5001834832014674267/playlist_eof.m3u8?t=6b1d60f0&us=97b79b6cae&sign=1a87b539d891ffe80fee18512b518aae
-#EXTINF:-1 tvg-id="R51951_0" tvg-name="12-12 14:30 澳NBL 凯恩斯太攀蛇 vs 布里斯班子弹 (104-107) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png" group-title="赛事回放",12-12 14:30 澳NBL 凯恩斯太攀蛇 vs 布里斯班子弹 (104-107) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a4bb2fa75001834832060504010/playlist_eof.m3u8?t=6b1d60a8&us=f52bf7dcc9&sign=21c2f87db6ee1265e3977bf4e267fba8
-#EXTINF:-1 tvg-id="R51951_0" tvg-name="12-12 14:30 澳NBL 凯恩斯太攀蛇 vs 布里斯班子弹 (104-107) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2f4677e5f2089fb794a968f25c2dcb3a.png" group-title="赛事回放",12-12 14:30 澳NBL 凯恩斯太攀蛇 vs 布里斯班子弹 (104-107) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e9ed4b0d5001834832013335241/playlist_eof.m3u8?t=6b1d60a8&us=f52bf7dcc9&sign=4cbbce3dc46fb3ddb63fdbb6023928ff
-#EXTINF:-1 tvg-id="R51811_0" tvg-name="12-12 14:30 日职丙 FC大阪 vs SC相模原 (1-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/df5c70d45e8e013f82e098da8d134134.png" group-title="赛事回放",12-12 14:30 日职丙 FC大阪 vs SC相模原 (1-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/00ab15715001834832010238336/playlist_eof.m3u8?t=6b1d610d&us=21d39d4b8f&sign=6689fe630b6a1e075b4ecbdd94749365
-#EXTINF:-1 tvg-id="R51990_0" tvg-name="12-12 14:05 日篮B2 岩手大公牛 vs 金泽武士团 (78-72) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/bcb478f91fa9177647848bc08ccc209c.png" group-title="赛事回放",12-12 14:05 日篮B2 岩手大公牛 vs 金泽武士团 (78-72) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8e9212845001834831949238074/playlist_eof.m3u8?t=6b1d6015&us=45d181dafb&sign=1abebdd7516c5d4d1caba6f721e424d1
-#EXTINF:-1 tvg-id="R51989_0" tvg-name="12-12 14:05 日篮B2 越谷阿尔法 vs 埼玉野马 (82-74) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f41f13f4060b6acecd0ad5b4ff04886b.png" group-title="赛事回放",12-12 14:05 日篮B2 越谷阿尔法 vs 埼玉野马 (82-74) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ce23623c5001834831902702567/playlist_eof.m3u8?t=6b1d604d&us=ae21963987&sign=328b35370f2e773bd18f39e726c080e1
-#EXTINF:-1 tvg-id="R51988_0" tvg-name="12-12 14:05 日篮B1 茨城机器人 vs 川崎雷霆勇者 (63-80) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ab5885f55b8ee6bfae8b65c8fe725694.png" group-title="赛事回放",12-12 14:05 日篮B1 茨城机器人 vs 川崎雷霆勇者 (63-80) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/85695df05001834832008614123/playlist_eof.m3u8?t=6b1d60e7&us=2ba4ba5693&sign=f5a76ba7647863631c0da4d048df1f9e
-#EXTINF:-1 tvg-id="R51987_0" tvg-name="12-12 14:05 日篮B1 宇都宫皇者 vs 东京太阳摇滚 (79-101) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/50e2bae889b7c8357b00ad82be779021.png" group-title="赛事回放",12-12 14:05 日篮B1 宇都宫皇者 vs 东京太阳摇滚 (79-101) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d612e2695001834832057664868/playlist_eof.m3u8?t=6b1d6002&us=5c85b9603d&sign=aa587d45dfe0399c701b8e1d301a4de4
-#EXTINF:-1 tvg-id="R51986_0" tvg-name="12-12 14:05 日篮B2 福岛火绊 vs 青森热力 (86-81) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1acc8c61fa454caeb4d3e8170b9bc076.png" group-title="赛事回放",12-12 14:05 日篮B2 福岛火绊 vs 青森热力 (86-81) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/7e6a8f205001834832008315897/playlist_eof.m3u8?t=6b1d611e&us=0681224fe9&sign=9c6f89df58a1353f0fce9f4b0f9769bf
-#EXTINF:-1 tvg-id="R51812_0" tvg-name="12-12 14:00 日职丙 FC琉球冲绳 vs 奈良俱乐部 (3-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/78032edddbd8c3c0c21c79f259b2185a.png" group-title="赛事回放",12-12 14:00 日职丙 FC琉球冲绳 vs 奈良俱乐部 (3-2) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1df3f8995001834832058400485/playlist_eof.m3u8?t=6b1d601d&us=2dbc9d3bb2&sign=8afe33e6be8e726126a2483cd1811d12
-#EXTINF:-1 tvg-id="R51810_0" tvg-name="12-12 14:00 日职乙 磐城FC vs 德岛漩涡 (0-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/fe52c67f0590ffcce6879aebfd39f165.png" group-title="赛事回放",12-12 14:00 日职乙 磐城FC vs 德岛漩涡 (0-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f5bd09a15001834832013858908/playlist_eof.m3u8?t=6b1d60ff&us=3c3a6897aa&sign=7bd9a48e110a7a3e223afd611602ce42
-#EXTINF:-1 tvg-id="R51809_0" tvg-name="12-12 14:00 澳女联 堪培拉联女足 vs 惠灵顿凤凰女足 (1-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/fd8ad42f4f7a3b8cbe094e6d166a0b2c.png" group-title="赛事回放",12-12 14:00 澳女联 堪培拉联女足 vs 惠灵顿凤凰女足 (1-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8ce8ad825001834832008986552/playlist_eof.m3u8?t=6b1d6049&us=c6f3f733b1&sign=562114829309e7dc200966d9a9c0e1a4
-#EXTINF:-1 tvg-id="R51748_0" tvg-name="12-12 14:00 澳超 中央海岸水手 vs 布里斯班狮吼 (0-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/4295d4c9acc95550f5a4360f0ba0d93f.png" group-title="赛事回放",12-12 14:00 澳超 中央海岸水手 vs 布里斯班狮吼 (0-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/34c94ee05001834832014266868/playlist_eof.m3u8?t=6b1d6062&us=9dcc9246c7&sign=3d077398c08f562e06bc7ebb148b3e64
-#EXTINF:-1 tvg-id="R51985_0" tvg-name="12-12 13:05 日篮B2 爱媛维京人 vs 横滨卓越 (73-84) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/718edfc8f37a1f76693b8c117bd41eb8.png" group-title="赛事回放",12-12 13:05 日篮B2 爱媛维京人 vs 横滨卓越 (73-84) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/16f05bde5001834831944626225/playlist_eof.m3u8?t=6b1d60be&us=1bfc954b34&sign=727a2d17aafb64dfaaf241795869821f
-#EXTINF:-1 tvg-id="R51984_0" tvg-name="12-12 13:05 日篮B2 冈山三环 vs 奈良雄心 (90-62) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/29f80ba7947910cdcebb747a145ec440.png" group-title="赛事回放",12-12 13:05 日篮B2 冈山三环 vs 奈良雄心 (90-62) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/05cc8b9a5001834832051551783/playlist_eof.m3u8?t=6b1d608b&us=1be69b900f&sign=c642558cd80de64afa18a68810e6526e
-#EXTINF:-1 tvg-id="R51983_0" tvg-name="12-12 13:05 日篮B2 岐阜猛扑 vs 香川五箭 (82-78) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/baf284a4b0e25068de89f55e658f676e.png" group-title="赛事回放",12-12 13:05 日篮B2 岐阜猛扑 vs 香川五箭 (82-78) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3dc0c5085001834831894573383/playlist_eof.m3u8?t=6b1d60df&us=9dd29d754e&sign=4371a9ef953d402604d6846a85d94544
-#EXTINF:-1 tvg-id="R51982_0" tvg-name="12-12 13:05 日篮B2 新潟天鹅 vs 山形飞龙 (98-69) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/df12f3ae37595a207de0e0ad55e4c0d1.png" group-title="赛事回放",12-12 13:05 日篮B2 新潟天鹅 vs 山形飞龙 (98-69) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a9e219c65001834832043111311/playlist_eof.m3u8?t=6b1d60e5&us=e36847771e&sign=00a063b1438b04821094dc499aa31f66
-#EXTINF:-1 tvg-id="R51981_0" tvg-name="12-12 13:05 日篮B1 秋田北部喜悦 vs 千叶喷射机 (91-90) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/518fcabe90dafc4100d80de02554a004.png" group-title="赛事回放",12-12 13:05 日篮B1 秋田北部喜悦 vs 千叶喷射机 (91-90) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0278fe1d5001834832003553994/playlist_eof.m3u8?t=6b1d6104&us=26f0eb86b1&sign=d27bd6686d2089025b22c501d9eafe25
-#EXTINF:-1 tvg-id="R51980_0" tvg-name="12-12 13:05 日篮B2 静冈顶点 vs 东京地球之友 (85-66) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/c8cc6d43c8c97ff1724a04c96388fae9.png" group-title="赛事回放",12-12 13:05 日篮B2 静冈顶点 vs 东京地球之友 (85-66) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2bb1aa505001834831897878164/playlist_eof.m3u8?t=6b1d60c2&us=955b01d311&sign=93e8eb7b0ad50558ec3d294c67d89456
-#EXTINF:-1 tvg-id="R51979_0" tvg-name="12-12 13:05 日篮B1 富山松鸡 vs 横滨海盗 (86-62) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/59e4cef4d8fefff596b7e767878416c6.png" group-title="赛事回放",12-12 13:05 日篮B1 富山松鸡 vs 横滨海盗 (86-62) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9e9f83385001834832005635851/playlist_eof.m3u8?t=6b1d60e5&us=e36847771e&sign=320b7bb0b9834d7ff581a72b3530c72b
-#EXTINF:-1 tvg-id="R51978_0" tvg-name="12-12 13:05 日篮B2 东京八王子市火车 vs 立川骰子 (69-81) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/9a8139a7d8b8d54c3f09098fe6c1bfb6.png" group-title="赛事回放",12-12 13:05 日篮B2 东京八王子市火车 vs 立川骰子 (69-81) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/dbf42aec5001834831896715891/playlist_eof.m3u8?t=6b1d611d&us=2224d7e9a8&sign=afa2afb675e99463b292031624f07492
-#EXTINF:-1 tvg-id="R51977_0" tvg-name="12-12 13:00 韩女甲 富川KEB女篮 vs 友利银行女篮 (54-63) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ec7668c871d5b6749b1e2632dce5d1d5.png" group-title="赛事回放",12-12 13:00 韩女甲 富川KEB女篮 vs 友利银行女篮 (54-63) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5312f8455001834832052598566/playlist_eof.m3u8?t=6b1d5ff0&us=3b3f6cffe8&sign=4127fb85a4a3fa694aebad255cdbb1e8
-#EXTINF:-1 tvg-id="R51976_0" tvg-name="12-12 13:00 日篮B2 德岛甘巴罗斯 vs 名古屋战鹰 (70-87) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5e82ce8473525078f706a8da09d776f7.png" group-title="赛事回放",12-12 13:00 日篮B2 德岛甘巴罗斯 vs 名古屋战鹰 (70-87) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6d018b2e5001834831898377059/playlist_eof.m3u8?t=6b1d608c&us=3d7d60a3ad&sign=9eefb028b51c81e9d3f4d7f0b50762d0
-#EXTINF:-1 tvg-id="R51954_0" tvg-name="12-12 13:00 韩篮甲 昌原LG猎隼 vs 蔚山现代太阳神 (94-81) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/b3a61f88692a8a3836f3b93ba65b98da.png" group-title="赛事回放",12-12 13:00 韩篮甲 昌原LG猎隼 vs 蔚山现代太阳神 (94-81) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/45c5a0505001834832004106149/playlist_eof.m3u8?t=6b1d60ab&us=94a8b551ec&sign=d7a5a01d0e40a51269fbe39b44a89b2b
-#EXTINF:-1 tvg-id="R51953_0" tvg-name="12-12 13:00 韩篮甲 安养赤红火箭 vs 高阳索诺天枪 (81-76) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/30683c359531664a5b97f129c047fcdc.png" group-title="赛事回放",12-12 13:00 韩篮甲 安养赤红火箭 vs 高阳索诺天枪 (81-76) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8d35f3d15001834831895696088/playlist_eof.m3u8?t=6b1d60e7&us=2ba4ba5693&sign=e372b83b05c82efcceed4805391f27a9
-#EXTINF:-1 tvg-id="R51808_0" tvg-name="12-12 13:00 日职丙 北九州向日葵 vs 福岛联 (2-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/fefa11f94d0efff34a0f98ee4440a34b.png" group-title="赛事回放",12-12 13:00 日职丙 北九州向日葵 vs 福岛联 (2-2) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1dd678ce5001834831897297851/playlist_eof.m3u8?t=6b1d60ab&us=94a8b551ec&sign=9ad70c7e393d98a93864ea7185007f30
-#EXTINF:-1 tvg-id="R51807_0" tvg-name="12-12 13:00 日职丙 群马草津温泉 vs 鸟取飞翔 (1-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/0a999ff8b768f0b5efb87511dc863265.png" group-title="赛事回放",12-12 13:00 日职丙 群马草津温泉 vs 鸟取飞翔 (1-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0279f8d55001834832003555273/playlist_eof.m3u8?t=6b1d611b&us=9193e21d9e&sign=c00804db21cccf05ac652d9b271d84a0
-#EXTINF:-1 tvg-id="R51806_0" tvg-name="12-12 13:00 日职丙 滋贺湖王 vs 长野帕塞罗 (0-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/c7c81ba5deb4cc8d28180e51e0944c74.png" group-title="赛事回放",12-12 13:00 日职丙 滋贺湖王 vs 长野帕塞罗 (0-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0b87da345001834832003918170/playlist_eof.m3u8?t=6b1d60f5&us=41b8f5bb7f&sign=fdd5076de16e714cf8d204e41c176d88
-#EXTINF:-1 tvg-id="R51805_0" tvg-name="12-12 13:00 日职乙 藤枝MYFC vs 枥木市FC (0-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/89fbdff34136c67636e2b4875ab03043.png" group-title="赛事回放",12-12 13:00 日职乙 藤枝MYFC vs 枥木市FC (0-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5d7ad2975001834832042195317/playlist_eof.m3u8?t=6b1d6105&us=1aad0e406e&sign=1f95133f2a580590fdb42c44b93a626e
-#EXTINF:-1 tvg-id="R51804_0" tvg-name="12-12 13:00 日职乙 RB大宫松鼠 vs 仙台七夕 (2-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/f3b0743cbe39963a20d4ffe3a8c64c2e.png" group-title="赛事回放",12-12 13:00 日职乙 RB大宫松鼠 vs 仙台七夕 (2-2) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5657ab9e5001834831945085234/playlist_eof.m3u8?t=6b1d60e7&us=2ba4ba5693&sign=900f803f7975d8c7719b7a51a65640c4
-#EXTINF:-1 tvg-id="R51803_0" tvg-name="12-12 13:00 日职乙 鸟栖砂岩 vs 横滨FC (3-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/0d7b400b61ad77a72d5d6d7db03077e7.png" group-title="赛事回放",12-12 13:00 日职乙 鸟栖砂岩 vs 横滨FC (3-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/7afe624f5001834831898973526/playlist_eof.m3u8?t=6b1d606b&us=910871dba6&sign=9c3feeae43a0e6518d2b999f6befe24c
-#EXTINF:-1 tvg-id="R51802_0" tvg-name="12-12 13:00 日职乙 大分三神 vs 宫崎棒牛鸟 (1-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/68bbaa087749b718f6399542f3f51e6d.png" group-title="赛事回放",12-12 13:00 日职乙 大分三神 vs 宫崎棒牛鸟 (1-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/718f960f5001834832001911417/playlist_eof.m3u8?t=6b1d60ec&us=21de4323ec&sign=4297d453e119ad3378fe2bbf28baf111
-#EXTINF:-1 tvg-id="R51745_0" tvg-name="12-12 13:00 日职联 大阪樱花 vs 町田泽维亚 (1-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/ab10ee503e539e55a9a11a9ff202405a.png" group-title="赛事回放",12-12 13:00 日职联 大阪樱花 vs 町田泽维亚 (1-2) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f704cd275001834832003082120/playlist_eof.m3u8?t=6b1d609b&us=b3761ff069&sign=3f9297ffefae81722d51c67edc3fe30b
-#EXTINF:-1 tvg-id="R51744_0" tvg-name="12-12 13:00 日职联 清水心跳 vs 神户胜利船 (3-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/fa4105f0408ef893d941e70ae003ab4c.png" group-title="赛事回放",12-12 13:00 日职联 清水心跳 vs 神户胜利船 (3-2) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6879cda65001834831898194207/playlist_eof.m3u8?t=6b1d6112&us=7861bdcb2a&sign=e2b0d754162071d8def3269b58257f7c
-#EXTINF:-1 tvg-id="R51743_0" tvg-name="12-12 13:00 韩K联 光州FC vs 首尔衣恋 (1-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/2e8e1e2a893d37e3f7260e97c807c28a.png" group-title="赛事回放",12-12 13:00 韩K联 光州FC vs 首尔衣恋 (1-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/564639255001834831945076844/playlist_eof.m3u8?t=6b1d6081&us=465f3e115b&sign=5442d9db177a69a3c8ca7c7322e20f3f
-#EXTINF:-1 tvg-id="R51801_0" tvg-name="12-12 12:45 日职乙 札幌冈萨多 vs 富山胜利 (1-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/2a2a5d251c157be485891c94a1e1a495.png" group-title="赛事回放",12-12 12:45 日职乙 札幌冈萨多 vs 富山胜利 (1-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b547d14b5001834832002522342/playlist_eof.m3u8?t=6b1d60a5&us=d7fd11b296&sign=5ffb2a5abf60e359418ed66f65b97979
-#EXTINF:-1 tvg-id="R51800_0" tvg-name="12-12 12:30 日职乙 甲府风林 vs 秋田蓝闪电 (3-3) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/61e08ae9a3b69ce77f30bf51e71b2a77.png" group-title="赛事回放",12-12 12:30 日职乙 甲府风林 vs 秋田蓝闪电 (3-3) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f790554a5001834831893844727/playlist_eof.m3u8?t=6b1d6037&us=c8caef9e04&sign=fa3fdbdc38d7870055c4ed83e61437e2
-#EXTINF:-1 tvg-id="R51973_0" tvg-name="12-12 12:05 日篮B1 名古屋钻石海豚 vs 佐贺气球人 (93-75) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5701c1bc70a4cd2a8f2fe9f3ffc72904.png" group-title="赛事回放",12-12 12:05 日篮B1 名古屋钻石海豚 vs 佐贺气球人 (93-75) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9cb17e1b5001834832046642635/playlist_eof.m3u8?t=6b1d6020&us=e116055ddd&sign=2f3ebb1e5f1ee22a9e14e1de3caededd
-#EXTINF:-1 tvg-id="R51972_0" tvg-name="12-12 12:00 澳女篮 本迪高精灵女篮 vs 吉朗毒液女篮 (99-91) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/59d79f751df984595a6d5384f476efec.png" group-title="赛事回放",12-12 12:00 澳女篮 本迪高精灵女篮 vs 吉朗毒液女篮 (99-91) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1ddedf365001834832000652846/playlist_eof.m3u8?t=6b1d6076&us=81a8ca04ec&sign=6d40eb6ef3ddb37a99d7f45eb27d3e05
-#EXTINF:-1 tvg-id="R51799_0" tvg-name="12-12 12:00 日足联 横滨体育 vs 岩手盛冈仙鹤 (2-3) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/ea53743f7d56c2bdff6b594fa6d0d833.png" group-title="赛事回放",12-12 12:00 日足联 横滨体育 vs 岩手盛冈仙鹤 (2-3) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8ba300795001834832039133492/playlist_eof.m3u8?t=6b1d6020&us=e116055ddd&sign=cc2f30688895d313efe715c7ef32f347
-#EXTINF:-1 tvg-id="R51798_0" tvg-name="12-12 12:00 日足联 新宿创造 vs 沼津青蓝 (1-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/15603c323750e4655fd2b0aaec710564.png" group-title="赛事回放",12-12 12:00 日足联 新宿创造 vs 沼津青蓝 (1-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4f245f6c5001834832038859578/playlist_eof.m3u8?t=6b1d6094&us=9f7ca3d4c5&sign=c691fa40a7b50b963207fd9728e9a685
-#EXTINF:-1 tvg-id="R51797_0" tvg-name="12-12 12:00 日足联 浦安矛船 vs 横河武藏野FC (1-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/7d932dfc6184b11de923cff4501fee01.png" group-title="赛事回放",12-12 12:00 日足联 浦安矛船 vs 横河武藏野FC (1-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/956bc6d25001834832046306323/playlist_eof.m3u8?t=6b1d60e8&us=a2f57f760f&sign=ae1a98f4da1745d7a47c0cfb47e22b98
-#EXTINF:-1 tvg-id="R51796_0" tvg-name="12-12 12:00 日足联 FC本田 vs 润梅尔青森 (1-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/32088f38a78d51cee7a9363cf621e68c.png" group-title="赛事回放",12-12 12:00 日足联 FC本田 vs 润梅尔青森 (1-2) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e5c935a15001834831940786630/playlist_eof.m3u8?t=6b1d6015&us=45d181dafb&sign=dbf89e0e9b49ce40c7703c4ce0d0a287
-#EXTINF:-1 tvg-id="R51747_0" tvg-name="12-12 12:00 澳超 奥克兰FC vs 悉尼FC (0-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/6eae40b446299cfb06316430ae387475.png" group-title="赛事回放",12-12 12:00 澳超 奥克兰FC vs 悉尼FC (0-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/924143ed5001834831997288237/playlist_eof.m3u8?t=6b1d6032&us=bd6d17a7fb&sign=f6a676e27ab4d8a71c9fb0cae0d104db
+#EXTINF:-1 tvg-id="L22" tvg-name="中台联 新北航源 vs 高雄先锋 - 直播22" tvg-logo="https://cdn.sportnanoapi.com/football/team/91e49a523ef52f9b264ce8c5a56d432b.png" group-title="中台联",中台联 新北航源 vs 高雄先锋 - 直播22
+https://hello.ooo0ooo.top/live/4643969.m3u8
+#EXTINF:-1 tvg-id="L208" tvg-name="中台联 新北航源 vs 高雄先锋 - 原声4" tvg-logo="https://cdn.sportnanoapi.com/football/team/91e49a523ef52f9b264ce8c5a56d432b.png" group-title="中台联",中台联 新北航源 vs 高雄先锋 - 原声4
+https://pul-tenm.gkykp.com/live/sd-1-4643969.m3u8?txSecret=087ea8c2f3b98338af0b2080323ee0b2&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L62" tvg-name="乌克超 利维贝雷 vs 基辅迪纳摩 - 直播62" tvg-logo="https://cdn.sportnanoapi.com/football/team/0e0537b4a101de487fce7ecf184772a5.png" group-title="乌克超",乌克超 利维贝雷 vs 基辅迪纳摩 - 直播62
+https://hello.ooo0ooo.top/live/4569747.m3u8
+#EXTINF:-1 tvg-id="L205" tvg-name="乌克超 利维贝雷 vs 基辅迪纳摩 - 原声1" tvg-logo="https://cdn.sportnanoapi.com/football/team/0e0537b4a101de487fce7ecf184772a5.png" group-title="乌克超",乌克超 利维贝雷 vs 基辅迪纳摩 - 原声1
+https://pul-tenm.gkykp.com/live/sd-1-4569747.m3u8?txSecret=e97f185d1dcc98530770a34adb84f66f&txTime=6B1E97C2
+#EXTINF:-1 tvg-id="L26" tvg-name="日女甲 山梨县蜂王女篮 vs 东京日月女篮 - 直播26" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e416830f4083698237c559f8988ddb25.png" group-title="日女甲",日女甲 山梨县蜂王女篮 vs 东京日月女篮 - 直播26
+https://hello.ooo0ooo.top/live/3962662.m3u8
+#EXTINF:-1 tvg-id="L32" tvg-name="日女甲 爱信飞翼女篮 vs 向日葵女篮 - 直播32" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/6806d45438584a5ce05b8ec04feab51b.png" group-title="日女甲",日女甲 爱信飞翼女篮 vs 向日葵女篮 - 直播32
+https://hello.ooo0ooo.top/live/3929766.m3u8
+#EXTINF:-1 tvg-id="L50" tvg-name="日篮B1 三远新凤凰 vs 群马雷鹤 - 直播50" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/324cc01635a186046d31bddd15807528.png" group-title="日篮B1",日篮B1 三远新凤凰 vs 群马雷鹤 - 直播50
+https://hello.ooo0ooo.top/live/3935335.m3u8
+#EXTINF:-1 tvg-id="L256" tvg-name="日篮B1 三远新凤凰 vs 群马雷鹤 - 原声52" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/324cc01635a186046d31bddd15807528.png" group-title="日篮B1",日篮B1 三远新凤凰 vs 群马雷鹤 - 原声52
+https://pul-tenm.gkykp.com/live/sd-2-3935335.m3u8?txSecret=b2a65336f956f81d1f3cc68e0ca81448&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L52" tvg-name="日篮B1 东京电击 vs 北海道风神 - 直播52" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/89b38d35baabff51bf0bee892f9df289.png" group-title="日篮B1",日篮B1 东京电击 vs 北海道风神 - 直播52
+https://hello.ooo0ooo.top/live/3934979.m3u8
+#EXTINF:-1 tvg-id="L254" tvg-name="日篮B1 东京电击 vs 北海道风神 - 原声50" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/89b38d35baabff51bf0bee892f9df289.png" group-title="日篮B1",日篮B1 东京电击 vs 北海道风神 - 原声50
+https://pul-tenm.gkykp.com/live/sd-2-3934979.m3u8?txSecret=17bd3e84c115eab485d69b8f5a7d778a&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L48" tvg-name="日篮B1 京都创荣 vs 神户鹳鸟 - 直播48" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/706def05df715f6e1a0c2e8e3cfcdc33.png" group-title="日篮B1",日篮B1 京都创荣 vs 神户鹳鸟 - 直播48
+https://hello.ooo0ooo.top/live/3935129.m3u8
+#EXTINF:-1 tvg-id="L207" tvg-name="日篮B1 京都创荣 vs 神户鹳鸟 - 原声3" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/706def05df715f6e1a0c2e8e3cfcdc33.png" group-title="日篮B1",日篮B1 京都创荣 vs 神户鹳鸟 - 原声3
+https://pul-tenm.gkykp.com/live/sd-2-3935129.m3u8?txSecret=eed2e5bfd2d387e6a87f4e4af081bc7f&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L39" tvg-name="日篮B1 信州勇士 vs 大阪七福神 - 直播39" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/d304b1c20b797f3a435ed2375ece319a.png" group-title="日篮B1",日篮B1 信州勇士 vs 大阪七福神 - 直播39
+https://hello.ooo0ooo.top/live/3935427.m3u8
+#EXTINF:-1 tvg-id="L250" tvg-name="日篮B1 信州勇士 vs 大阪七福神 - 原声46" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/d304b1c20b797f3a435ed2375ece319a.png" group-title="日篮B1",日篮B1 信州勇士 vs 大阪七福神 - 原声46
+https://pul-tenm.gkykp.com/live/sd-2-3935427.m3u8?txSecret=4eeb114d9d8f504f918235e4d80b22ef&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L51" tvg-name="日篮B1 宇都宫皇者 vs 东京太阳摇滚 - 直播51" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/50e2bae889b7c8357b00ad82be779021.png" group-title="日篮B1",日篮B1 宇都宫皇者 vs 东京太阳摇滚 - 直播51
+https://hello.ooo0ooo.top/live/3935186.m3u8
+#EXTINF:-1 tvg-id="L255" tvg-name="日篮B1 宇都宫皇者 vs 东京太阳摇滚 - 原声51" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/50e2bae889b7c8357b00ad82be779021.png" group-title="日篮B1",日篮B1 宇都宫皇者 vs 东京太阳摇滚 - 原声51
+https://pul-tenm.gkykp.com/live/sd-2-3935186.m3u8?txSecret=15cc71187a224e02b60c12450727d88e&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L42" tvg-name="日篮B1 富山松鸡 vs 横滨海盗 - 直播42" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/59e4cef4d8fefff596b7e767878416c6.png" group-title="日篮B1",日篮B1 富山松鸡 vs 横滨海盗 - 直播42
+https://hello.ooo0ooo.top/live/3935278.m3u8
+#EXTINF:-1 tvg-id="L247" tvg-name="日篮B1 富山松鸡 vs 横滨海盗 - 原声43" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/59e4cef4d8fefff596b7e767878416c6.png" group-title="日篮B1",日篮B1 富山松鸡 vs 横滨海盗 - 原声43
+https://pul-tenm.gkykp.com/live/sd-2-3935278.m3u8?txSecret=18d7676e792f0a7bbb298d9cd6dbc132&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L53" tvg-name="日篮B1 茨城机器人 vs 川崎雷霆勇者 - 直播53" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ab5885f55b8ee6bfae8b65c8fe725694.png" group-title="日篮B1",日篮B1 茨城机器人 vs 川崎雷霆勇者 - 直播53
+https://hello.ooo0ooo.top/live/3934830.m3u8
+#EXTINF:-1 tvg-id="L233" tvg-name="日篮B1 茨城机器人 vs 川崎雷霆勇者 - 原声29" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ab5885f55b8ee6bfae8b65c8fe725694.png" group-title="日篮B1",日篮B1 茨城机器人 vs 川崎雷霆勇者 - 原声29
+https://pul-tenm.gkykp.com/live/sd-2-3934830.m3u8?txSecret=cec92232586a1dc757109b0d3220ed3e&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L40" tvg-name="日篮B2 冈山三环 vs 奈良雄心 - 直播40" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/29f80ba7947910cdcebb747a145ec440.png" group-title="日篮B2",日篮B2 冈山三环 vs 奈良雄心 - 直播40
+https://hello.ooo0ooo.top/live/3935407.m3u8
+#EXTINF:-1 tvg-id="L249" tvg-name="日篮B2 冈山三环 vs 奈良雄心 - 原声45" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/29f80ba7947910cdcebb747a145ec440.png" group-title="日篮B2",日篮B2 冈山三环 vs 奈良雄心 - 原声45
+https://pul-tenm.gkykp.com/live/sd-2-3935407.m3u8?txSecret=85888117456b43169333b73bbd2627f9&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L215" tvg-name="日篮B2 岐阜猛扑 vs 香川五箭 - 原声11" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/baf284a4b0e25068de89f55e658f676e.png" group-title="日篮B2",日篮B2 岐阜猛扑 vs 香川五箭 - 原声11
+https://pul-tenm.gkykp.com/live/sd-2-3934126.m3u8?txSecret=8ebfa85161f1c2107f707b7b0f71fd53&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L44" tvg-name="日篮B2 静冈顶点 vs 东京地球之友 - 直播44" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/c8cc6d43c8c97ff1724a04c96388fae9.png" group-title="日篮B2",日篮B2 静冈顶点 vs 东京地球之友 - 直播44
+https://hello.ooo0ooo.top/live/3935049.m3u8
+#EXTINF:-1 tvg-id="L245" tvg-name="日篮B2 静冈顶点 vs 东京地球之友 - 原声41" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/c8cc6d43c8c97ff1724a04c96388fae9.png" group-title="日篮B2",日篮B2 静冈顶点 vs 东京地球之友 - 原声41
+https://pul-tenm.gkykp.com/live/sd-2-3935049.m3u8?txSecret=bff57db673a6949e38ac0eb37d90ede1&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L56" tvg-name="日职联 名古屋鲸鱼 vs 水户蜀葵 - 直播56" tvg-logo="https://cdn.sportnanoapi.com/football/team/32aa68e1fa3d62dad572d19b21a09353.png" group-title="日职联",日职联 名古屋鲸鱼 vs 水户蜀葵 - 直播56
+https://hello.ooo0ooo.top/live/4555304.m3u8
+#EXTINF:-1 tvg-id="L209" tvg-name="日职联 名古屋鲸鱼 vs 水户蜀葵 - 原声5" tvg-logo="https://cdn.sportnanoapi.com/football/team/32aa68e1fa3d62dad572d19b21a09353.png" group-title="日职联",日职联 名古屋鲸鱼 vs 水户蜀葵 - 原声5
+https://pul-tenm.gkykp.com/live/hd-en-1-4555304.m3u8?txSecret=dd0106f7392aff488f556179f5d1a25e&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L3" tvg-name="日职联 浦和红钻 vs 川崎前锋 - 直播3" tvg-logo="https://cdn.sportnanoapi.com/football/team/ca15e36551392e8c99b53b5b2f8531d3.png" group-title="日职联",日职联 浦和红钻 vs 川崎前锋 - 直播3
+https://hello.ooo0ooo.top/live/4555316.m3u8
+#EXTINF:-1 tvg-id="L214" tvg-name="日职联 浦和红钻 vs 川崎前锋 - 原声10" tvg-logo="https://cdn.sportnanoapi.com/football/team/ca15e36551392e8c99b53b5b2f8531d3.png" group-title="日职联",日职联 浦和红钻 vs 川崎前锋 - 原声10
+https://pul-tenm.gkykp.com/live/hd-en-1-4555316.m3u8?txSecret=322cacb89a9fbeb0057dc6178bf5f57c&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L19" tvg-name="日职联 福冈黄蜂 vs FC东京 - 直播19" tvg-logo="https://cdn.sportnanoapi.com/football/team/bf0e2229b39b6cb6fd17e9d0f3fb747e.png" group-title="日职联",日职联 福冈黄蜂 vs FC东京 - 直播19
+https://hello.ooo0ooo.top/live/4555347.m3u8
+#EXTINF:-1 tvg-id="L220" tvg-name="日职联 福冈黄蜂 vs FC东京 - 原声16" tvg-logo="https://cdn.sportnanoapi.com/football/team/bf0e2229b39b6cb6fd17e9d0f3fb747e.png" group-title="日职联",日职联 福冈黄蜂 vs FC东京 - 原声16
+https://pul-tenm.gkykp.com/live/hd-en-1-4555347.m3u8?txSecret=0ddc9a1575133c7914b99fa8fa17204a&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L49" tvg-name="澳NBL 东南墨尔本凤凰 vs 珀斯野猫 - 直播49" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fb957ad093d309e8c337aeb83ebe7857.png" group-title="澳NBL",澳NBL 东南墨尔本凤凰 vs 珀斯野猫 - 直播49
+https://hello.ooo0ooo.top/live/3925937.m3u8
+#EXTINF:-1 tvg-id="L226" tvg-name="澳NBL 东南墨尔本凤凰 vs 珀斯野猫 - 原声22" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fb957ad093d309e8c337aeb83ebe7857.png" group-title="澳NBL",澳NBL 东南墨尔本凤凰 vs 珀斯野猫 - 原声22
+https://pul-tenm.gkykp.com/live/hd-en-2-3925937.m3u8?txSecret=876c7345f5e7dccacecb8e246392b9a2&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L20" tvg-name="澳女联 中央海岸水手女足 vs 布里斯班狮吼女足 - 直播20" tvg-logo="https://cdn.sportnanoapi.com/football/team/55233b8d9e0c1a7348ec42d02a2bd219.png" group-title="澳女联",澳女联 中央海岸水手女足 vs 布里斯班狮吼女足 - 直播20
+https://hello.ooo0ooo.top/live/4625703.m3u8
+#EXTINF:-1 tvg-id="L225" tvg-name="澳女联 中央海岸水手女足 vs 布里斯班狮吼女足 - 原声21" tvg-logo="https://cdn.sportnanoapi.com/football/team/55233b8d9e0c1a7348ec42d02a2bd219.png" group-title="澳女联",澳女联 中央海岸水手女足 vs 布里斯班狮吼女足 - 原声21
+https://pul-tenm.gkykp.com/live/sd-1-4625703.m3u8?txSecret=ee33b589b1078e7d4cabacb72ebf9e10&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L23" tvg-name="韩女甲 富川KEB女篮 vs 清州KB之星女篮 - 直播23" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ec7668c871d5b6749b1e2632dce5d1d5.png" group-title="韩女甲",韩女甲 富川KEB女篮 vs 清州KB之星女篮 - 直播23
+https://hello.ooo0ooo.top/live/3946081.m3u8
+#EXTINF:-1 tvg-id="L211" tvg-name="韩女甲 富川KEB女篮 vs 清州KB之星女篮 - 原声7" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ec7668c871d5b6749b1e2632dce5d1d5.png" group-title="韩女甲",韩女甲 富川KEB女篮 vs 清州KB之星女篮 - 原声7
+https://pul-tenm.gkykp.com/live/sd-2-3946081.m3u8?txSecret=1c9a96d1a89659280f17a9caeb5cc724&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="L21" tvg-name="香港超 至尊沙田 vs 冠忠南区 - 直播21" tvg-logo="https://cdn.sportnanoapi.com/football/team/ac0571895891a41686c52b77ef7e2532.png" group-title="香港超",香港超 至尊沙田 vs 冠忠南区 - 直播21
+https://hello.ooo0ooo.top/live/4602393.m3u8
+#EXTINF:-1 tvg-id="L206" tvg-name="香港超 至尊沙田 vs 冠忠南区 - 原声2" tvg-logo="https://cdn.sportnanoapi.com/football/team/ac0571895891a41686c52b77ef7e2532.png" group-title="香港超",香港超 至尊沙田 vs 冠忠南区 - 原声2
+https://pul-tenm.gkykp.com/live/sd-1-4602393.m3u8?txSecret=c92f6ad514cc247dabd6024f895e1103&txTime=6B1F96C1
+#EXTINF:-1 tvg-id="R52098_0" tvg-name="12-13 13:00 日职丙 枥木SC vs FC岐阜 (3-3) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/085e1ec0b3510610667169d0322bd17e.png" group-title="赛事回放",12-13 13:00 日职丙 枥木SC vs FC岐阜 (3-3) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/feb3255f5001834832170239837/playlist_eof.m3u8?t=6b1e8b45&us=ef254879b2&sign=3bff3651c0508ffb6bc5fb6aac75e77e
+#EXTINF:-1 tvg-id="R52097_0" tvg-name="12-13 13:00 日职丙 鹿儿岛联 vs 松本山雅 (2-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/ee938da6f631119cd2995f69f067c44b.png" group-title="赛事回放",12-13 13:00 日职丙 鹿儿岛联 vs 松本山雅 (2-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/cbb4acc95001834832128358797/playlist_eof.m3u8?t=6b1e8b53&us=56fcf50e89&sign=5aafdefd458fb76277c137769b0bc0b6
+#EXTINF:-1 tvg-id="R52096_0" tvg-name="12-13 13:00 日职丙 赞岐釜玉海 vs 爱媛FC (1-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/939efe234ca3f91c42df88abb1dfa395.png" group-title="赛事回放",12-13 13:00 日职丙 赞岐釜玉海 vs 爱媛FC (1-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b60a324c5001834832179368946/playlist_eof.m3u8?t=6b1e8b91&us=13e3e71daa&sign=2a0901c24a9a544981b1eb94940d0bf4
+#EXTINF:-1 tvg-id="R52035_0" tvg-name="12-13 13:00 日职联 广岛三箭 vs 鹿岛鹿角 (3-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/c81d5ff7a33a4f6a9312a8703f619352.png" group-title="赛事回放",12-13 13:00 日职联 广岛三箭 vs 鹿岛鹿角 (3-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/56ddb0175001834832028308380/playlist_eof.m3u8?t=6b1e8b8d&us=10c0d91668&sign=0b70f148428751fc65ab30159936819c
+#EXTINF:-1 tvg-id="R52255_0" tvg-name="12-13 12:05 日篮B1 名古屋钻石海豚 vs 佐贺气球人 (79-62) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5701c1bc70a4cd2a8f2fe9f3ffc72904.png" group-title="赛事回放",12-13 12:05 日篮B1 名古屋钻石海豚 vs 佐贺气球人 (79-62) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9e90fdf55001834832124621275/playlist_eof.m3u8?t=6b1e8b64&us=06d01aebd8&sign=eb12e224042a2bdb97de2640091b3f86
+#EXTINF:-1 tvg-id="R52230_0" tvg-name="12-13 12:00 澳NBL 阿德莱德36人 vs 悉尼国王 (62-83) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/af9d0a8374fb9658485eadbe1e224f4c.png" group-title="赛事回放",12-13 12:00 澳NBL 阿德莱德36人 vs 悉尼国王 (62-83) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9ac5dc995001834832172308355/playlist_eof.m3u8?t=6b1e8bd7&us=7593efa022&sign=6b788c6295326b06a517c55b80e4c665
+#EXTINF:-1 tvg-id="R52230_0" tvg-name="12-13 12:00 澳NBL 阿德莱德36人 vs 悉尼国王 (62-83) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/af9d0a8374fb9658485eadbe1e224f4c.png" group-title="赛事回放",12-13 12:00 澳NBL 阿德莱德36人 vs 悉尼国王 (62-83) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/95977b825001834832165329368/playlist_eof.m3u8?t=6b1e8bd7&us=7593efa022&sign=da3519f7a05ff54669de072693fc1e8c
+#EXTINF:-1 tvg-id="R52093_0" tvg-name="12-13 12:00 日足联 天籁枚方 vs 三重十四 (0-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/b49cc3f6e7e8cf4400978ffcd64698fe.jpg" group-title="赛事回放",12-13 12:00 日足联 天籁枚方 vs 三重十四 (0-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/5995bd3b5001834832171821187/playlist_eof.m3u8?t=6b1e8c14&us=5bfe4983a4&sign=f3fdc35df1efeba07e75fe17e1c75d58
+#EXTINF:-1 tvg-id="R52092_0" tvg-name="12-13 12:00 日足联 J-利斯FC vs 冲绳SV (0-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/23133bd9e1c8344cd70516c1e01ee7e9.png" group-title="赛事回放",12-13 12:00 日足联 J-利斯FC vs 冲绳SV (0-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/463701b75001834832123164393/playlist_eof.m3u8?t=6b1e8bd8&us=8892dd134a&sign=82fd75d99e0c75b0bec64c2706950f19
+#EXTINF:-1 tvg-id="R52091_0" tvg-name="12-13 12:00 日足联 丸安冈崎 vs VONDS市原 (3-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/5e9c5787e22ccc293bd023543dc8ec7f.png" group-title="赛事回放",12-13 12:00 日足联 丸安冈崎 vs VONDS市原 (3-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/43dda3d55001834832164113932/playlist_eof.m3u8?t=6b1e8bc9&us=875729a250&sign=10cc29acfbbb6832a0c688a018db6c4a
+#EXTINF:-1 tvg-id="R52090_0" tvg-name="12-13 12:00 日足联 本田制锁 vs 大分红温泉 (2-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/c3193d175a6db6a5a47226ca5bb30719.png" group-title="赛事回放",12-13 12:00 日足联 本田制锁 vs 大分红温泉 (2-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9770a1b55001834832124307382/playlist_eof.m3u8?t=6b1e8c00&us=b20c7d7600&sign=f882cd528ab25e734be3176ccf49aef1
+#EXTINF:-1 tvg-id="R52089_0" tvg-name="12-13 12:00 日职丙 熊本深红 vs 金泽共进 (2-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/809e95942827f1fca7b6c5cffd4777cb.png" group-title="赛事回放",12-13 12:00 日职丙 熊本深红 vs 金泽共进 (2-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a963efa65001834832172991945/playlist_eof.m3u8?t=6b1e8bc9&us=875729a250&sign=ad015f727015a25d28b57e92a0b9eeaa
+#EXTINF:-1 tvg-id="R52088_0" tvg-name="12-13 12:00 日职乙 山形山神 vs 八户于南乡 (0-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/5f12aeb3876fe101ab8b486ff9ea679a.png" group-title="赛事回放",12-13 12:00 日职乙 山形山神 vs 八户于南乡 (0-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4ade10d75001834832164415083/playlist_eof.m3u8?t=6b1e8bcf&us=59c4d42f08&sign=f3a779b8336d6d46f7f8fc0e2d9f5d1a
+#EXTINF:-1 tvg-id="R52088_0" tvg-name="12-13 12:00 日职乙 山形山神 vs 八户于南乡 (0-1) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/football/team/5f12aeb3876fe101ab8b486ff9ea679a.png" group-title="赛事回放",12-13 12:00 日职乙 山形山神 vs 八户于南乡 (0-1) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9c3e24bb5001834832124525980/playlist_eof.m3u8?t=6b1e8bcf&us=59c4d42f08&sign=0fd69c552632678d32131b99c09cd00e
+#EXTINF:-1 tvg-id="R52032_0" tvg-name="12-13 12:00 日职联 横滨水手 vs 长崎航海 (1-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/78ddaaa79d9502f5e2df0fbb6261f937.png" group-title="赛事回放",12-13 12:00 日职联 横滨水手 vs 长崎航海 (1-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/982306a85001834832165459928/playlist_eof.m3u8?t=6b1e8b9b&us=1a0317804d&sign=05339142b85630e6e107a74f3b51c052
+#EXTINF:-1 tvg-id="R52493_0" tvg-name="12-13 11:00 NCAA 犹他州立大学 vs 温斯罗普大学 (127-72) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/09cc1d375236476ba0ac885b66b11bff.png" group-title="赛事回放",12-13 11:00 NCAA 犹他州立大学 vs 温斯罗普大学 (127-72) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b0826a8e5001834832121308044/playlist_eof.m3u8?t=6b1e8b83&us=eb4f162f46&sign=141d232ba1c65695587f3695ffdca823
+#EXTINF:-1 tvg-id="R52492_0" tvg-name="12-13 11:00 NCAA 加州州立北岭分校 vs 北达科他大学 (82-72) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e6ae40db25bf90b947c507fc131f7276.png" group-title="赛事回放",12-13 11:00 NCAA 加州州立北岭分校 vs 北达科他大学 (82-72) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a216ad7c5001834832053652493/playlist_eof.m3u8?t=6b1e8baa&us=cdfcf940c3&sign=0a4c41099e5aee1f90664964164b118b
+#EXTINF:-1 tvg-id="R52225_0" tvg-name="12-13 11:00 NBA 开拓者 vs 老鹰 (114-121) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4512175b1415f69816e816160093bcc0.png" group-title="赛事回放",12-13 11:00 NBA 开拓者 vs 老鹰 (114-121) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e9e762615001834832166671906/playlist_eof.m3u8?t=6b1e8b0b&us=48738cb90b&sign=a69879ee92bac371eddd6ec8057ab966
+#EXTINF:-1 tvg-id="R52225_0" tvg-name="12-13 11:00 NBA 开拓者 vs 老鹰 (114-121) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4512175b1415f69816e816160093bcc0.png" group-title="赛事回放",12-13 11:00 NBA 开拓者 vs 老鹰 (114-121) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e91ebb745001834832159859699/playlist_eof.m3u8?t=6b1e8b0b&us=48738cb90b&sign=cbd6c57fb0ab682dbd0bc369c1f262b5
+#EXTINF:-1 tvg-id="R52225_0" tvg-name="12-13 11:00 NBA 开拓者 vs 老鹰 (114-121) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4512175b1415f69816e816160093bcc0.png" group-title="赛事回放",12-13 11:00 NBA 开拓者 vs 老鹰 (114-121) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/92f2dea55001834832158477158/playlist_eof.m3u8?t=6b1e8b0b&us=48738cb90b&sign=b44f4b70d62d92451c226d567616e9a0
+#EXTINF:-1 tvg-id="R52491_0" tvg-name="12-13 10:30 NCAA 加州贝克斯菲尔德 vs 怀蒂埃尔 (101-70) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/40461066b01f4dbba202ca2f01edda41.png" group-title="赛事回放",12-13 10:30 NCAA 加州贝克斯菲尔德 vs 怀蒂埃尔 (101-70) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/513806da5001834832116864504/playlist_eof.m3u8?t=6b1e8be3&us=e9a71ddd13&sign=0a61ddf182881ab19a567bb6cfe839cc
+#EXTINF:-1 tvg-id="R52224_0" tvg-name="12-13 10:30 NBA 爵士 vs 掘金 (123-137) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="赛事回放",12-13 10:30 NBA 爵士 vs 掘金 (123-137) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/46c59c605001834832164297084/playlist_eof.m3u8?t=6b1e8b5d&us=ff22972987&sign=517a690deb071e09f964d3deb7803813
+#EXTINF:-1 tvg-id="R52224_0" tvg-name="12-13 10:30 NBA 爵士 vs 掘金 (123-137) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="赛事回放",12-13 10:30 NBA 爵士 vs 掘金 (123-137) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/fe7656e75001834832163498692/playlist_eof.m3u8?t=6b1e8b5d&us=ff22972987&sign=da51b5da87e3044e8e1044011243e54e
+#EXTINF:-1 tvg-id="R52224_0" tvg-name="12-13 10:30 NBA 爵士 vs 掘金 (123-137) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="赛事回放",12-13 10:30 NBA 爵士 vs 掘金 (123-137) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0a47a75a5001834832010677950/playlist_eof.m3u8?t=6b1e8b5d&us=ff22972987&sign=d3d82bc8301d89294c04fa5e4a1624e6
+#EXTINF:-1 tvg-id="R52045_0" tvg-name="12-13 10:10 美职业 温哥华白浪 vs 圣路易斯城 (2-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/527dcdb6260004a2c8f61fae9345f133.png" group-title="赛事回放",12-13 10:10 美职业 温哥华白浪 vs 圣路易斯城 (2-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a473e6305001834832114040537/playlist_eof.m3u8?t=6b1e8b63&us=725685270f&sign=b58f8b8231fb0f3b5da21f46ecc89e31
+#EXTINF:-1 tvg-id="R52045_0" tvg-name="12-13 10:10 美职业 温哥华白浪 vs 圣路易斯城 (2-0) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/football/team/527dcdb6260004a2c8f61fae9345f133.png" group-title="赛事回放",12-13 10:10 美职业 温哥华白浪 vs 圣路易斯城 (2-0) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/cc9d3af85001834832016193616/playlist_eof.m3u8?t=6b1e8b63&us=725685270f&sign=ddcd4c4aada573b3f236b0faf343d2d1
+#EXTINF:-1 tvg-id="R52485_0" tvg-name="12-13 10:00 NCAA 加州大学圣地亚哥分校 vs 斯坦顿大学 (91-57) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/70f29e59dd2e4397b7dd19c6e36622af.png" group-title="赛事回放",12-13 10:00 NCAA 加州大学圣地亚哥分校 vs 斯坦顿大学 (91-57) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b329fa525001834832162500463/playlist_eof.m3u8?t=6b1e8c14&us=5bfe4983a4&sign=b522864f7c2c122489eeeb8c9d5bfa85
+#EXTINF:-1 tvg-id="R52484_0" tvg-name="12-13 10:00 NCAA 科罗拉多大学 vs 中阿肯色大学 (70-72) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/10eb3caf422d16dc43d0a9999eebf606.png" group-title="赛事回放",12-13 10:00 NCAA 科罗拉多大学 vs 中阿肯色大学 (70-72) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a42698565001834832012661096/playlist_eof.m3u8?t=6b1e8c14&us=5bfe4983a4&sign=2b65f4c484eabb284c64fe4d008e3361
+#EXTINF:-1 tvg-id="R52252_0" tvg-name="12-13 10:00 澳女篮 悉尼火焰女篮 vs 汤斯维尔火力女篮 (91-102) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/47e10372ce2979b896bb30fae79dde8d.png" group-title="赛事回放",12-13 10:00 澳女篮 悉尼火焰女篮 vs 汤斯维尔火力女篮 (91-102) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6d8a2d795001834832161851075/playlist_eof.m3u8?t=6b1e8b5e&us=ccaa570a3c&sign=20c537b58d34c30a28e1bd2992c161ac
+#EXTINF:-1 tvg-id="R52252_0" tvg-name="12-13 10:00 澳女篮 悉尼火焰女篮 vs 汤斯维尔火力女篮 (91-102) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/47e10372ce2979b896bb30fae79dde8d.png" group-title="赛事回放",12-13 10:00 澳女篮 悉尼火焰女篮 vs 汤斯维尔火力女篮 (91-102) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b2b76d945001834832155730233/playlist_eof.m3u8?t=6b1e8b5e&us=ccaa570a3c&sign=31d74f7658da2c8f8836303541144486
+#EXTINF:-1 tvg-id="R52251_0" tvg-name="12-13 10:00 新西兰女联 大陆普瓦凯女篮 vs 陶兰加怀伊女篮 (81-94) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/55a34103e311f9131150b1b21af83ae6.png" group-title="赛事回放",12-13 10:00 新西兰女联 大陆普瓦凯女篮 vs 陶兰加怀伊女篮 (81-94) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/aec80f995001834832162340585/playlist_eof.m3u8?t=6b1e8b5d&us=ff22972987&sign=ee700ab3e9b57bc023f4e550961dbfbf
+#EXTINF:-1 tvg-id="R52223_0" tvg-name="12-13 10:00 NBA 太阳 vs 森林狼 (119-131) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png" group-title="赛事回放",12-13 10:00 NBA 太阳 vs 森林狼 (119-131) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/018f2b535001834832115716070/playlist_eof.m3u8?t=6b1e8b1d&us=0d00702fad&sign=b7cf4d69c0fdf7ca651889888ed0d146
+#EXTINF:-1 tvg-id="R52223_0" tvg-name="12-13 10:00 NBA 太阳 vs 森林狼 (119-131) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png" group-title="赛事回放",12-13 10:00 NBA 太阳 vs 森林狼 (119-131) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1c2d8db95001834832160690606/playlist_eof.m3u8?t=6b1e8b1d&us=0d00702fad&sign=7bcc5852623e83a129eaed1f540a4ae5
+#EXTINF:-1 tvg-id="R52223_0" tvg-name="12-13 10:00 NBA 太阳 vs 森林狼 (119-131) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/da3c882a7e0bc592b4c1ba9d8c5fb68d.png" group-title="赛事回放",12-13 10:00 NBA 太阳 vs 森林狼 (119-131) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0f3a3e135001834832153304354/playlist_eof.m3u8?t=6b1e8b1d&us=0d00702fad&sign=816b6cf0935cbc44a30c79b053f50b12
+#EXTINF:-1 tvg-id="R52087_0" tvg-name="12-13 10:00 哥斯甲 萨普里萨 vs 阿拉胡埃伦斯 (1-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/9d9f49c182f05d684f38fbb480eba34b.png" group-title="赛事回放",12-13 10:00 哥斯甲 萨普里萨 vs 阿拉胡埃伦斯 (1-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/570c1e575001834832011648741/playlist_eof.m3u8?t=6b1e8b84&us=989587e0cc&sign=085e9c949498bc238c4bce6eba376ec8
+#EXTINF:-1 tvg-id="R52222_0" tvg-name="12-13 09:30 NBA 热火 vs 尼克斯 (104-98) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png" group-title="赛事回放",12-13 09:30 NBA 热火 vs 尼克斯 (104-98) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8b838f4b5001834832158111300/playlist_eof.m3u8?t=6b1e8bb2&us=77d8e73401&sign=78c844e75a4ad65e62e43f5ff846e35c
+#EXTINF:-1 tvg-id="R52222_0" tvg-name="12-13 09:30 NBA 热火 vs 尼克斯 (104-98) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png" group-title="赛事回放",12-13 09:30 NBA 热火 vs 尼克斯 (104-98) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a0bb81e45001834832005700010/playlist_eof.m3u8?t=6b1e8bb2&us=77d8e73401&sign=1461b9de1870e0ec00cf798d22e8ad7c
+#EXTINF:-1 tvg-id="R52222_0" tvg-name="12-13 09:30 NBA 热火 vs 尼克斯 (104-98) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ff7ccef6a6b79c6417ee8367946b0aec.png" group-title="赛事回放",12-13 09:30 NBA 热火 vs 尼克斯 (104-98) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b7f5d7355001834832043726017/playlist_eof.m3u8?t=6b1e8bb2&us=77d8e73401&sign=a53ea3b5af418d700f8e9fa4a6c49981
+#EXTINF:-1 tvg-id="R52483_0" tvg-name="12-13 09:00 NCAA 康涅狄格大学 vs 堪萨斯大学 (84-77) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/0c2a64fde5e3a55a894081785797791e.png" group-title="赛事回放",12-13 09:00 NCAA 康涅狄格大学 vs 堪萨斯大学 (84-77) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/16623b7f5001834832112575478/playlist_eof.m3u8?t=6b1e8bff&us=ded35c575d&sign=4e4ff02334b98caf9a2869ae52154c9a
+#EXTINF:-1 tvg-id="R52482_0" tvg-name="12-13 09:00 NCAA 阿肯色岩城 vs 南伊利诺大学 (93-99) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/bd8ecde0c3ad4829ae1331efe94c7ab5.png" group-title="赛事回放",12-13 09:00 NCAA 阿肯色岩城 vs 南伊利诺大学 (93-99) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/bd508fa65001834832111013620/playlist_eof.m3u8?t=6b1e8bf9&us=157ffff287&sign=4516306daa16e93489faabe73503732d
+#EXTINF:-1 tvg-id="R52481_0" tvg-name="12-13 09:00 NCAA 芝加哥洛约拉大学 vs 印第安纳大学波利斯分校 (69-66) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/1d7c9cf0ba2a8eb5247835659b6a3362.png" group-title="赛事回放",12-13 09:00 NCAA 芝加哥洛约拉大学 vs 印第安纳大学波利斯分校 (69-66) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/79e2e3d25001834832110446605/playlist_eof.m3u8?t=6b1e8bf9&us=157ffff287&sign=e4b8d2382576bf645d3533e9f24e5a20
+#EXTINF:-1 tvg-id="R52221_0" tvg-name="12-13 09:00 NBA 骑士 vs 勇士 (106-116) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png" group-title="赛事回放",12-13 09:00 NBA 骑士 vs 勇士 (106-116) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ec06cec15001834832006696483/playlist_eof.m3u8?t=6b1e8bdd&us=509264c438&sign=feb18c065b204d7702a965b0282954dd
+#EXTINF:-1 tvg-id="R52221_0" tvg-name="12-13 09:00 NBA 骑士 vs 勇士 (106-116) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png" group-title="赛事回放",12-13 09:00 NBA 骑士 vs 勇士 (106-116) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/7769075c5001834832110325889/playlist_eof.m3u8?t=6b1e8bdd&us=509264c438&sign=8b423ed142036829569bd447bf5ef159
+#EXTINF:-1 tvg-id="R52221_0" tvg-name="12-13 09:00 NBA 骑士 vs 勇士 (106-116) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/57c938e35ceb2ee92562a09c4165fb47.png" group-title="赛事回放",12-13 09:00 NBA 骑士 vs 勇士 (106-116) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e03587ce5001834832006170441/playlist_eof.m3u8?t=6b1e8bdd&us=509264c438&sign=1c608ac5216d291b3c0a1b2b51dbb4c6
+#EXTINF:-1 tvg-id="R52086_0" tvg-name="12-13 09:00 墨女超 蒙特雷女足 vs 瓜达拉哈拉女足 (1-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/19c556045bbdc3aae1101beb27d6ee9c.png" group-title="赛事回放",12-13 09:00 墨女超 蒙特雷女足 vs 瓜达拉哈拉女足 (1-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e9d889175001834832149008253/playlist_eof.m3u8?t=6b1e8b5e&us=ccaa570a3c&sign=9642c45f8ff635f92e93ef24c1794e63
+#EXTINF:-1 tvg-id="R52477_0" tvg-name="12-13 08:30 NCAA 杜肯大学 vs 堪尼席斯 (85-67) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/e80995f5c3da33a9612e0b9246e4f738.png" group-title="赛事回放",12-13 08:30 NCAA 杜肯大学 vs 堪尼席斯 (85-67) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b562f2055001834832036883882/playlist_eof.m3u8?t=6b1e8bfd&us=9f9a45c041&sign=bb721b2782f98ef4c919e2be868df417
+#EXTINF:-1 tvg-id="R52220_0" tvg-name="12-13 08:30 NBA 76人 vs 魔术 (100-118) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="赛事回放",12-13 08:30 NBA 76人 vs 魔术 (100-118) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6039407d5001834832106653638/playlist_eof.m3u8?t=6b1e8b86&us=6cc31eb2c4&sign=5d46886c0452ba09ed284ba645ff7bd3
+#EXTINF:-1 tvg-id="R52220_0" tvg-name="12-13 08:30 NBA 76人 vs 魔术 (100-118) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="赛事回放",12-13 08:30 NBA 76人 vs 魔术 (100-118) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/476f3fd95001834832109691620/playlist_eof.m3u8?t=6b1e8b86&us=6cc31eb2c4&sign=473ace97085444ec2d8dd48906c2acaa
+#EXTINF:-1 tvg-id="R52220_0" tvg-name="12-13 08:30 NBA 76人 vs 魔术 (100-118) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/06e7bde6cca98873fe971fad4e67a9b6.png" group-title="赛事回放",12-13 08:30 NBA 76人 vs 魔术 (100-118) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/030d807e5001834832146027496/playlist_eof.m3u8?t=6b1e8b86&us=6cc31eb2c4&sign=0c9555725260d536e1753fe6907a6975
+#EXTINF:-1 tvg-id="R52480_0" tvg-name="12-13 08:00 NCAA 密苏里大学 vs 内布拉斯加大学 (83-75) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/9f9ae89d34bb4eba955cb17dfc8226ad.png" group-title="赛事回放",12-13 08:00 NCAA 密苏里大学 vs 内布拉斯加大学 (83-75) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3d7b86b35001834832109208242/playlist_eof.m3u8?t=6b1e8b3b&us=fe142dcf02&sign=d2a2480399b9eb2730edc3e2deb771d6
+#EXTINF:-1 tvg-id="R52479_0" tvg-name="12-13 08:00 NCAA 西肯塔基 vs 阿拉巴马大学伯明翰分校 (89-68) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/843b00ead582d109a70852c19d053520.png" group-title="赛事回放",12-13 08:00 NCAA 西肯塔基 vs 阿拉巴马大学伯明翰分校 (89-68) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/908c27085001834832005021108/playlist_eof.m3u8?t=6b1e8b29&us=18e73c9ab9&sign=918146d4a3c1734e9edc3505c86e5fe2
+#EXTINF:-1 tvg-id="R52478_0" tvg-name="12-13 08:00 NCAA 达顿大学 vs 南佛罗里达大学 (77-81) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/a6e3a21191bd27cc8299be15428ab1f9.png" group-title="赛事回放",12-13 08:00 NCAA 达顿大学 vs 南佛罗里达大学 (77-81) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/4402763f5001834832004088929/playlist_eof.m3u8?t=6b1e8b52&us=97cd3d128f&sign=5fcf49dc6653a89f5004cd469dbfbc86
+#EXTINF:-1 tvg-id="R52219_0" tvg-name="12-13 08:00 NBA 奇才 vs 黄蜂 (90-96) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png" group-title="赛事回放",12-13 08:00 NBA 奇才 vs 黄蜂 (90-96) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/ebe9ae7c5001834832108019639/playlist_eof.m3u8?t=6b1e8b0e&us=666174c00e&sign=c66a595eb9bc8e9c9369f43a858d9562
+#EXTINF:-1 tvg-id="R52219_0" tvg-name="12-13 08:00 NBA 奇才 vs 黄蜂 (90-96) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png" group-title="赛事回放",12-13 08:00 NBA 奇才 vs 黄蜂 (90-96) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/27eb2e025001834832143544796/playlist_eof.m3u8?t=6b1e8b0e&us=666174c00e&sign=451f470361699536dcb1a2303d419c11
+#EXTINF:-1 tvg-id="R52219_0" tvg-name="12-13 08:00 NBA 奇才 vs 黄蜂 (90-96) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png" group-title="赛事回放",12-13 08:00 NBA 奇才 vs 黄蜂 (90-96) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/07817f4d5001834832105140740/playlist_eof.m3u8?t=6b1e8b0e&us=666174c00e&sign=c663ea20e911bee723cab46c61889a14
+#EXTINF:-1 tvg-id="R52044_0" tvg-name="12-13 07:40 美职业 新英格兰革命 vs 夏洛特FC (2-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/f1b7c49790e05778f194ed436515b240.png" group-title="赛事回放",12-13 07:40 美职业 新英格兰革命 vs 夏洛特FC (2-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/2158e10a5001834832031015612/playlist_eof.m3u8?t=6b1e8bf3&us=089b6e91db&sign=fc2dac0bcb8509e31b334d495a03cd8e
+#EXTINF:-1 tvg-id="R52044_0" tvg-name="12-13 07:40 美职业 新英格兰革命 vs 夏洛特FC (2-0) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/football/team/f1b7c49790e05778f194ed436515b240.png" group-title="赛事回放",12-13 07:40 美职业 新英格兰革命 vs 夏洛特FC (2-0) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/270cc96a5001834831999018457/playlist_eof.m3u8?t=6b1e8bf3&us=089b6e91db&sign=515b9e2965e464bc98c51687924b27d8
+#EXTINF:-1 tvg-id="R52467_0" tvg-name="12-13 07:30 NCAA 新墨西哥大学 vs 加州圣玛丽大学 (92-91) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/b3de75924e22df44b5329264db6820cd.png" group-title="赛事回放",12-13 07:30 NCAA 新墨西哥大学 vs 加州圣玛丽大学 (92-91) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/347414475001834832150874896/playlist_eof.m3u8?t=6b1e8be9&us=321ba7de7a&sign=b7c6742048747d208af001524fa3049e
+#EXTINF:-1 tvg-id="R52250_0" tvg-name="12-13 07:00 巴西甲 摩日达斯克鲁济斯 vs 博塔弗戈 (109-65) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5c7885e39f348766735a235c20385cd5.png" group-title="赛事回放",12-13 07:00 巴西甲 摩日达斯克鲁济斯 vs 博塔弗戈 (109-65) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a43840bb5001834832148358250/playlist_eof.m3u8?t=6b1e8b35&us=c541e3a645&sign=62c25fd1e1f2575dfbef1bdb2920711a
+#EXTINF:-1 tvg-id="R52466_0" tvg-name="12-13 06:00 NCAA 乔治亚南方学院 vs 北卡大学威明顿分校 (68-78) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/d45a7b996af1160eaf366da05328d272.png" group-title="赛事回放",12-13 06:00 NCAA 乔治亚南方学院 vs 北卡大学威明顿分校 (68-78) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c66c421a5001834832104679620/playlist_eof.m3u8?t=6b1e8bc2&us=99abacfa5c&sign=55f651bf8951f695dc3f88b3ea66e695
+#EXTINF:-1 tvg-id="R52465_0" tvg-name="12-13 06:00 NCAA 杰克逊维尔州立大学 vs 东田纳西州立大学 (75-72) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/a0140431f709cb7d7caab1b9cadbb9ec.png" group-title="赛事回放",12-13 06:00 NCAA 杰克逊维尔州立大学 vs 东田纳西州立大学 (75-72) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/20776c345001834832136471007/playlist_eof.m3u8?t=6b1e8b96&us=7008dc4fbe&sign=d29e28917f4bc7c8cea9c53b2ffe898b
+#EXTINF:-1 tvg-id="R52464_0" tvg-name="12-13 06:00 NCAA 太平洋大学 vs 犹他河谷大学 (77-57) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/402e4e3d93de592a0bb7cc75e9418e33.png" group-title="赛事回放",12-13 06:00 NCAA 太平洋大学 vs 犹他河谷大学 (77-57) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d802dd195001834832135650626/playlist_eof.m3u8?t=6b1e8c10&us=16fa9c6ff9&sign=126248171125f36d6d63b540bf73c5c7
+#EXTINF:-1 tvg-id="R52218_0" tvg-name="12-13 06:00 NBA 灰熊 vs 雄鹿 (136-103) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png" group-title="赛事回放",12-13 06:00 NBA 灰熊 vs 雄鹿 (136-103) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/359826de5001834832096481551/playlist_eof.m3u8?t=6b1e8c30&us=bf7dc26b3b&sign=7b718b463c74cba41d980bcc60d0c280
+#EXTINF:-1 tvg-id="R52218_0" tvg-name="12-13 06:00 NBA 灰熊 vs 雄鹿 (136-103) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png" group-title="赛事回放",12-13 06:00 NBA 灰熊 vs 雄鹿 (136-103) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/0e9fd4bc5001834832027518194/playlist_eof.m3u8?t=6b1e8c30&us=bf7dc26b3b&sign=de7c2935f53011740576cf192d94f705
+#EXTINF:-1 tvg-id="R52218_0" tvg-name="12-13 06:00 NBA 灰熊 vs 雄鹿 (136-103) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/5150102b33043405b63b2e7c72759fa8.png" group-title="赛事回放",12-13 06:00 NBA 灰熊 vs 雄鹿 (136-103) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c857e0195001834832098153026/playlist_eof.m3u8?t=6b1e8c30&us=bf7dc26b3b&sign=cee1f8c520a52b574594c01d89086c83
+#EXTINF:-1 tvg-id="R52085_0" tvg-name="12-13 06:00 阿甲 罗萨里奥中央 vs 河床 (0-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/925e9365900b159acf4493eb401fdc18.png" group-title="赛事回放",12-13 06:00 阿甲 罗萨里奥中央 vs 河床 (0-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8d28a4b95001834832134722906/playlist_eof.m3u8?t=6b1e8baa&us=cdfcf940c3&sign=90744ddadf567668d1581daee852bd90
+#EXTINF:-1 tvg-id="R52084_0" tvg-name="12-13 05:30 厄瓜甲 奥伦斯CS vs 曼塔 (4-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/6aee0e3c4adf0a133ff26dd20c7ea29f.png" group-title="赛事回放",12-13 05:30 厄瓜甲 奥伦斯CS vs 曼塔 (4-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/45ece43d5001834832140780297/playlist_eof.m3u8?t=6b1e8b0c&us=0b132460da&sign=47ee0a515052d90f1659d3e28e19bde4
