@@ -403,74 +403,8 @@
       "source": "星微Vip"
     },
     {
-      "name": "👖裤佬IPTV直播",
-      "url": "https://iptv.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "👖裤佬体育直播",
-      "url": "https://jsnzkpg.de5.net/all.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "👖裤佬抖音直播",
-      "url": "https://douyin.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "👖裤佬快手直播",
-      "url": "https://kuaishou.445569.xyz/list.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "👖裤佬虎牙直播",
-      "url": "https://yahu.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "👖裤佬斗鱼直播",
-      "url": "https://douyu.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "👖裤佬酷狗直播",
-      "url": "https://kugou.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "👖裤佬来疯直播",
-      "url": "https://laifeng.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "👖裤佬百战直播",
-      "url": "https://baizhan.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "👖裤佬Twitch直播",
-      "url": "https://twitch.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "👖裤佬TikTok直播",
-      "url": "https://tiktok.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "🍿咪咕TV直播",
-      "url": "http://8.137.121.66:20241",
+      "name": "Kimentanm4线",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
       "source": "海量直播线路"
     },
@@ -483,42 +417,6 @@
     {
       "name": "野火直播",
       "url": "https://zhangqun1818.serv00.net/zq/野火改.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "初秋语",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "Ray",
-      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "本地live文件",
-      "url": "http://127.0.0.1:9978/file/XYQTVBox/live.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "FMM_IPV6",
-      "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "live1线",
-      "url": "http://xhztv.top/xhz/live.txt",
-      "ua": "okhttp/3.15",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "Kimentanm2线1线",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
       "source": "海量直播线路"
     },
@@ -537,6 +435,30 @@
     {
       "name": "fanmingming",
       "url": "https://play.iptv365.org/香雅情/lives/fanmingming.txt",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "本地live文件",
+      "url": "http://127.0.0.1:9978/file/XYQTVBox/live.txt",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "FMM_IPV6",
+      "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "初秋语",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "Ray",
+      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt",
       "ua": "",
       "source": "海量直播线路"
     },
@@ -592,6 +514,90 @@
       "name": "APTV",
       "url": "https://wget.la/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
       "ua": "okhttp/3.15,AptvPlayer/1.4.0",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬IPTV直播",
+      "url": "https://iptv.445569.xyz/live.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬体育直播",
+      "url": "https://jsnzkpg.de5.net/all.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬抖音直播",
+      "url": "https://douyin.445569.xyz/live.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬快手直播",
+      "url": "https://kuaishou.445569.xyz/list.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬虎牙直播",
+      "url": "https://hyhy.445569.xyz/live.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬斗鱼直播",
+      "url": "https://douyu.445569.xyz/live.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬酷狗直播",
+      "url": "https://kugou.445569.xyz/live.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬来疯直播",
+      "url": "https://laifeng.445569.xyz/live.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬百战直播",
+      "url": "https://baizhan.445569.xyz/live.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬Twitch直播",
+      "url": "https://twitch.445569.xyz/live.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬TikTok直播",
+      "url": "https://tiktok.445569.xyz/live.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "🍿咪咕TV直播",
+      "url": "http://8.137.121.66:20241",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "live1线",
+      "url": "http://xhztv.top/xhz/live.txt",
+      "ua": "okhttp/3.15",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬虎牙直播1线",
+      "url": "https://yahu.445569.xyz/live.m3u",
+      "ua": "",
       "source": "海量直播线路"
     },
     {
