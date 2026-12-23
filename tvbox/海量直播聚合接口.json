@@ -403,21 +403,15 @@
       "source": "星微Vip"
     },
     {
-      "name": "初秋语",
-      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt",
+      "name": "本地live文件",
+      "url": "http://127.0.0.1:9978/file/XYQTVBox/live.txt",
       "ua": "",
       "source": "海量直播线路"
     },
     {
-      "name": "Ray",
-      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt",
+      "name": "FMM_IPV6",
+      "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
       "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "live1线",
-      "url": "http://xhztv.top/xhz/live.txt",
-      "ua": "okhttp/3.15",
       "source": "海量直播线路"
     },
     {
@@ -481,36 +475,6 @@
       "source": "海量直播线路"
     },
     {
-      "name": "本地live文件",
-      "url": "http://127.0.0.1:9978/file/XYQTVBox/live.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "FMM_IPV6",
-      "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "BMCH",
-      "url": "https://play.iptv365.org/香雅情/lives/BMCH.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "Tianmu",
-      "url": "https://play.iptv365.org/香雅情/lives/Tianmu.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "fanmingming",
-      "url": "https://play.iptv365.org/香雅情/lives/fanmingming.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
       "name": "👖裤佬IPTV直播",
       "url": "https://iptv.445569.xyz/live.m3u",
       "ua": "",
@@ -553,18 +517,6 @@
       "source": "海量直播线路"
     },
     {
-      "name": "👖裤佬来疯直播",
-      "url": "https://laifeng.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "👖裤佬百战直播",
-      "url": "https://baizhan.445569.xyz/live.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
       "name": "👖裤佬Twitch直播",
       "url": "https://twitch.445569.xyz/live.m3u",
       "ua": "",
@@ -579,6 +531,54 @@
     {
       "name": "🍿华视界APP抓包",
       "url": "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "初秋语",
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/gaotianliuyun/gao/master/list.txt",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "Ray",
+      "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "live1线",
+      "url": "http://xhztv.top/xhz/live.txt",
+      "ua": "okhttp/3.15",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "BMCH",
+      "url": "https://play.iptv365.org/香雅情/lives/BMCH.txt",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "Tianmu",
+      "url": "https://play.iptv365.org/香雅情/lives/Tianmu.txt",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "fanmingming",
+      "url": "https://play.iptv365.org/香雅情/lives/fanmingming.txt",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬来疯直播",
+      "url": "https://laifeng.445569.xyz/live.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "👖裤佬百战直播",
+      "url": "https://baizhan.445569.xyz/live.m3u",
       "ua": "",
       "source": "海量直播线路"
     },
