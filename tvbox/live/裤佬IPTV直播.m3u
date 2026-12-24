@@ -3,28 +3,30 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️ TG频道@stymei",☁️官网地址jsnzkpg.com
 https://tymov2.a.kwimgs.com/upic/2026/12/24/15/BMjAyNjEyMjQxNTMyNDlfNDI0MDI5NTBfMjIwMjcyNzc4NjY1XzFfMw==_b_B5b00edc7a4deefef3f2bbf64f95e9e3a.mp4
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/0cf0e53eca40eee5d07c8f85e1425963.png" group-title="牙买超",牙买超 竞技联队 vs 普莱森特法山 - 直播6
-https://hello.ooo0ooo.top/live/4680590.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/0cf0e53eca40eee5d07c8f85e1425963.png" group-title="牙买超",牙买超 竞技联队 vs 普莱森特法山 - 原声4
-https://pul-tenm.gkykp.com/live/sd-1-4680590.m3u8?txSecret=5aa1d27ceb42ec5a749ec0a18f40ec95&txTime=6B2EED00
-#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/0cf0e53eca40eee5d07c8f85e1425963.png" group-title="牙买超",牙买超 竞技联队 vs 普莱森特法山 - 高清6
-https://hello.ooo0ooo.top/play/4680590.m3u8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/0cf0e53eca40eee5d07c8f85e1425963.png" group-title="赛事回放",12-25 04:30 牙买超 竞技联队 vs 普莱森特法山 (0-3) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/933da7a15001834833698690210/playlist_eof.m3u8?t=6b2ded6f&us=3b57f206e8&sign=2bff9c8c430e4a6ac320ab2882fc68a8
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/594209ef41234822a5e4c7d15a374eda.png" group-title="赛事回放",12-25 04:00 牙买超 纯果FC vs 蒙特歌湾联 (1-2) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/668446055001834833599417631/playlist_eof.m3u8?t=6b2dedad&us=f79c84abfc&sign=638c3f535f3e7104c313bec4ae6a0346
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/b097863b6be22fe45ff9c3ce9849c991.png" group-title="赛事回放",12-25 04:00 牙买超 敦伯霍登 vs 阿内特加登斯 (1-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/35a170435001834833659914054/playlist_eof.m3u8?t=6b2dedfc&us=db62fc705a&sign=213a15a16177c681da328b6231e85746
+#EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/acd13ba5d6eeda01d5c5a72b8213d9f2.png" group-title="赛事回放",12-25 04:00 牙买超 莫利尼斯联 vs 查珀尔顿 (2-3) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e7af6bdf5001834833648054606/playlist_eof.m3u8?t=6b2dedf0&us=a0d00ce53b&sign=8c01aa7b1c077f3efdfb1b194d673e8c
 #EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/f81f7bb9cf129a0f1c66880d7fba5d7b.png" group-title="赛事回放",12-25 02:00 埃及超 佩特洛捷特 vs 现代体育 (0-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/563117695001834833639625927/playlist_eof.m3u8?t=6b2de1d3&us=c75c01cf93&sign=6ec70fd10a16af4f3db2eeeacc6520bf
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/563117695001834833639625927/playlist_eof.m3u8?t=6b2dee60&us=b7ac86bcb5&sign=62f9dd7f2617213e72a2b5ef11121b37
 #EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/a3aa0a3edad49e47cf6018481e51054e.png" group-title="赛事回放",12-25 02:00 摩洛超 拉贾竞技 vs 维达德 (3-2) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e5d521265001834833689074363/playlist_eof.m3u8?t=6b2de1d7&us=b445aa1ca1&sign=a6e28dc05e402ad9f32cac9cd525ef52
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e5d521265001834833689074363/playlist_eof.m3u8?t=6b2dee10&us=d41e6e4053&sign=595d377f871f3b4f5380a22a5c9af35d
 #EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/8dee40fb1b26ee38a0d8e8a8333f89a8.png" group-title="赛事回放",12-25 02:00 埃及超 克娄巴特拉陶瓷 vs 开罗国民 (2-2) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e5665c3d5001834833689010337/playlist_eof.m3u8?t=6b2de24a&us=79d7ae8fba&sign=2a36c31a2094dd543660a0a4cb4b463c
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e5665c3d5001834833689010337/playlist_eof.m3u8?t=6b2ded95&us=654748a2c1&sign=0f41d7eabb47161aaecf4bce529e343f
 #EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/8dee40fb1b26ee38a0d8e8a8333f89a8.png" group-title="赛事回放",12-25 02:00 埃及超 克娄巴特拉陶瓷 vs 开罗国民 (2-2) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/616199295001834833694750927/playlist_eof.m3u8?t=6b2de24a&us=79d7ae8fba&sign=8dac9d4b0744afe4ee95e1b52a57adcb
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/616199295001834833694750927/playlist_eof.m3u8?t=6b2ded95&us=654748a2c1&sign=0a8e6b3bb2c1b9fb6203cd5890119652
 #EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/12f2f63f8c3bda08b4a9f0a68ff1be85.png" group-title="赛事回放",12-25 01:30 土杯 贝西克塔斯 vs 埃斯基谢希尔体育 (5-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/231f0c0b5001834833676798134/playlist_eof.m3u8?t=6b2de1e6&us=ca2d04138d&sign=5e5bc91d7bb4668aeae4dfad4451ec4d
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/231f0c0b5001834833676798134/playlist_eof.m3u8?t=6b2dee61&us=b1e439845a&sign=75ea13e421c533ce4d7576b39d83db0b
 #EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/bb651f6d2f74439da8802b96989ea0d3.png" group-title="赛事回放",12-25 00:00 俄篮超 坦波夫 vs 莫斯科中央陆军B队 (76-69) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8086045b5001834833626503409/playlist_eof.m3u8?t=6b2de20b&us=632e30ae3d&sign=b238560602cb32bf5710fd6eaba46878
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8086045b5001834833626503409/playlist_eof.m3u8?t=6b2ded94&us=b744ee9c79&sign=6787c12293516da539b9fe1cfc6df202
 #EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f35be5880daf35e0ba3057b7b0893de7.png" group-title="赛事回放",12-25 00:00 俄篮超 希姆基 vs 库尔斯克罗斯人 (115-71) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/812b0f0d5001834833626597378/playlist_eof.m3u8?t=6b2de20b&us=632e30ae3d&sign=1e295165d69d28bef9ba39d0ed3de031
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/812b0f0d5001834833626597378/playlist_eof.m3u8?t=6b2ded4c&us=86b37706dc&sign=35dc1b40b103a4b2ad28ac9dd3274b8b
 #EXTINF:-1 tvg-logo="https://cdn.sportnanoapi.com/football/team/9dc9c8f928d5cafdc90a747fe0439c2d.png" group-title="赛事回放",12-25 00:00 土杯 特拉布宗 vs 锡巴特 (4-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/473e62a15001834833670190765/playlist_eof.m3u8?t=6b2de131&us=0be8cc3b25&sign=8f71b7598a681b2ec37fe8a7c8772374
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/473e62a15001834833670190765/playlist_eof.m3u8?t=6b2dedd5&us=be94d05786&sign=034fa3bba9999017fcc0d21d3c3557a3
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV1.png" group-title="🇨🇳央卫视频道",CCTV1
 http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
 #EXTINF:-1 tvg-logo="https://epg.112114.xyz/logo/CCTV2.png" group-title="🇨🇳央卫视频道",CCTV2
