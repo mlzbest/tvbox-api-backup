@@ -6,16 +6,22 @@ https://txmov2.a.kwimgs.com/upic/2026/10/14/14/BMjAyNjEwMTQxNDQzMTZfNDI0MDI5NTBf
 #EXTINF:-1 tvg-id="L2" tvg-name="NBA 76人 vs 湖人 - 直播2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="NBA",NBA 76人 vs 湖人 - 直播2
 https://hello.ooo0ooo.top/live/3931246.m3u8
 #EXTINF:-1 tvg-id="L206" tvg-name="NBA 76人 vs 湖人 - 原声2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="NBA",NBA 76人 vs 湖人 - 原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931246.m3u8?txSecret=8d47e1eb720e0be9f78bd01f85c07d8c&txTime=6B303E08
+https://pul-tenm.gkykp.com/live/hd-en-2-3931246.m3u8?txSecret=73a2056f3f61eb53bdfae969c78a11e5&txTime=6B3049C0
 #EXTINF:-1 tvg-id="L818" tvg-name="NBA 76人 vs 湖人 - 高清2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png" group-title="NBA",NBA 76人 vs 湖人 - 高清2
 https://hello.ooo0ooo.top/play/3931246.m3u8
+#EXTINF:-1 tvg-id="R54096_0" tvg-name="12-26 03:30 NBA 凯尔特人 vs 热火 (131-85) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png" group-title="赛事回放",12-26 03:30 NBA 凯尔特人 vs 热火 (131-85) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/9f171b215001834833647214584/playlist_eof.m3u8?t=6b2f3e91&us=9f738a09f6&sign=2a34963c799ae736141a9e50a8aa614c
+#EXTINF:-1 tvg-id="R54096_0" tvg-name="12-26 03:30 NBA 凯尔特人 vs 热火 (131-85) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png" group-title="赛事回放",12-26 03:30 NBA 凯尔特人 vs 热火 (131-85) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/d4df24fa5001834833831506191/playlist_eof.m3u8?t=6b2f3e91&us=9f738a09f6&sign=a113259939403fb64c2a8e580c1c9c7b
+#EXTINF:-1 tvg-id="R54096_0" tvg-name="12-26 03:30 NBA 凯尔特人 vs 热火 (131-85) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png" group-title="赛事回放",12-26 03:30 NBA 凯尔特人 vs 热火 (131-85) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/86a355c85001834833793665093/playlist_eof.m3u8?t=6b2f3e91&us=9f738a09f6&sign=5497dd1d40a689f3b1701a560e893254
 #EXTINF:-1 tvg-id="R54095_0" tvg-name="12-26 01:00 NBA 尼克斯 vs 马刺 (91-93) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="赛事回放",12-26 01:00 NBA 尼克斯 vs 马刺 (91-93) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a4469e365001834833810083433/playlist_eof.m3u8?t=6b2f327a&us=461d24915b&sign=e58cf2d5746604f4df228be8e91068a5
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a4469e365001834833810083433/playlist_eof.m3u8?t=6b2f3ee8&us=ab05156e6f&sign=1dbd6e2f66022bae58b84f66a23bb8ea
 #EXTINF:-1 tvg-id="R54095_0" tvg-name="12-26 01:00 NBA 尼克斯 vs 马刺 (91-93) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="赛事回放",12-26 01:00 NBA 尼克斯 vs 马刺 (91-93) - 超清中文1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6b887b125001834833819858487/playlist_eof.m3u8?t=6b2f327a&us=461d24915b&sign=2074fd3ae603e4e3faa05c4d5f68b9bb
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/6b887b125001834833819858487/playlist_eof.m3u8?t=6b2f3ee8&us=ab05156e6f&sign=7ba062ec76175013e79608bca558148e
 #EXTINF:-1 tvg-id="R54095_0" tvg-name="12-26 01:00 NBA 尼克斯 vs 马刺 (91-93) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png" group-title="赛事回放",12-26 01:00 NBA 尼克斯 vs 马刺 (91-93) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b8b45d015001834833810903929/playlist_eof.m3u8?t=6b2f327a&us=461d24915b&sign=0fc8d0f822632da3468c4186fe4aef64
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b8b45d015001834833810903929/playlist_eof.m3u8?t=6b2f3ee8&us=ab05156e6f&sign=01148b9b9a790f246c8120fc858ed7e2
 #EXTINF:-1 tvg-id="R54106_0" tvg-name="12-26 00:00 土篮超 巴赫斯塞希尔科勒吉 vs 特拉布宗体育 (101-79) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f1927a27cf6e35dcc5286dde124d6b46.png" group-title="赛事回放",12-26 00:00 土篮超 巴赫斯塞希尔科勒吉 vs 特拉布宗体育 (101-79) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/27702c415001834833815179505/playlist_eof.m3u8?t=6b2f3270&us=bbf5240df4&sign=a7c1ed968375d63bc1616821aeefa1c8
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/27702c415001834833815179505/playlist_eof.m3u8?t=6b2f3ef7&us=cb1ac8ddf1&sign=96c3e243cda933dcbe97f7705143c50b
 #EXTINF:-1 tvg-id="R54023_0" tvg-name="12-26 00:00 摩洛超 马拉肯查 vs 拉巴特联盟 (0-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/e6d014b447c5ebded36c1976fd866cb4.png" group-title="赛事回放",12-26 00:00 摩洛超 马拉肯查 vs 拉巴特联盟 (0-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3d0334be5001834833805206692/playlist_eof.m3u8?t=6b2f32b2&us=63624f86a7&sign=5cd505aa27f7f84ce3dd472ef9990158
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3d0334be5001834833805206692/playlist_eof.m3u8?t=6b2f3f23&us=e7c1acd2a2&sign=ed9942b2bd23c4c456e522885054ecd0
