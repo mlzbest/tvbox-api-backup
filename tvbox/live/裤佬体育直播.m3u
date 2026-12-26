@@ -3,63 +3,59 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://jsnz.pages.dev/f/5ab7e916.gif" group-title="✈️TG频道@stymei",☁️官网jsnzkpg.com
 https://txmov2.a.kwimgs.com/upic/2026/10/14/14/BMjAyNjEwMTQxNDQzMTZfNDI0MDI5NTBfMjEyMTU4NDQ3NDA2XzFfMw==_b_Bb05c2aefdd05533532a50f686c56208c.mp4
+#EXTINF:-1 tvg-id="L3" tvg-name="NBA 步行者 vs 爵士 - 直播3" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="NBA",NBA 步行者 vs 爵士 - 直播3
+https://hello.ooo0ooo.top/live/3931882.m3u8
+#EXTINF:-1 tvg-id="L205" tvg-name="NBA 步行者 vs 爵士 - 原声1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="NBA",NBA 步行者 vs 爵士 - 原声1
+https://pul-tenm.gkykp.com/live/hd-en-2-3931882.m3u8?txSecret=132a46bb8ec3b016cfd40e74282658f8&txTime=6B319168
+#EXTINF:-1 tvg-id="L819" tvg-name="NBA 步行者 vs 爵士 - 高清3" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/8c88df221129169246c5b8a82955fa34.png" group-title="NBA",NBA 步行者 vs 爵士 - 高清3
+https://hello.ooo0ooo.top/play/3931882.m3u8
 #EXTINF:-1 tvg-id="L7" tvg-name="NBA 黄蜂 vs 老鹰 - 直播7" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png" group-title="NBA",NBA 黄蜂 vs 老鹰 - 直播7
 https://hello.ooo0ooo.top/live/3931881.m3u8
 #EXTINF:-1 tvg-id="L206" tvg-name="NBA 黄蜂 vs 老鹰 - 原声2" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png" group-title="NBA",NBA 黄蜂 vs 老鹰 - 原声2
-https://pul-tenm.gkykp.com/live/hd-en-2-3931881.m3u8?txSecret=ea611719a34cbf505f5057240412ac0a&txTime=6B317F98
+https://pul-tenm.gkykp.com/live/hd-en-2-3931881.m3u8?txSecret=67d27cb6127e7b6a53ac6fb35934e45d&txTime=6B319168
 #EXTINF:-1 tvg-id="L823" tvg-name="NBA 黄蜂 vs 老鹰 - 高清7" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4e67b14905a05af9e1bd04406bf8690f.png" group-title="NBA",NBA 黄蜂 vs 老鹰 - 高清7
 https://hello.ooo0ooo.top/play/3931881.m3u8
-#EXTINF:-1 tvg-id="L6" tvg-name="摩洛超 梅克内斯 vs 玛利比菲斯 - 直播6" tvg-logo="https://cdn.sportnanoapi.com/football/team/6b992da9528f0bc780cb842e291ba313.png" group-title="摩洛超",摩洛超 梅克内斯 vs 玛利比菲斯 - 直播6
-https://hello.ooo0ooo.top/live/4632915.m3u8
-#EXTINF:-1 tvg-id="L218" tvg-name="摩洛超 梅克内斯 vs 玛利比菲斯 - 原声14" tvg-logo="https://cdn.sportnanoapi.com/football/team/6b992da9528f0bc780cb842e291ba313.png" group-title="摩洛超",摩洛超 梅克内斯 vs 玛利比菲斯 - 原声14
-https://pul-tenm.gkykp.com/live/sd-1-4632915.m3u8?txSecret=60fa48fac06ab4e152c8045296109571&txTime=6B317F98
-#EXTINF:-1 tvg-id="L822" tvg-name="摩洛超 梅克内斯 vs 玛利比菲斯 - 高清6" tvg-logo="https://cdn.sportnanoapi.com/football/team/6b992da9528f0bc780cb842e291ba313.png" group-title="摩洛超",摩洛超 梅克内斯 vs 玛利比菲斯 - 高清6
-https://hello.ooo0ooo.top/play/4632915.m3u8
-#EXTINF:-1 tvg-id="L2" tvg-name="比甲 拉路维尔 vs SK贝弗伦 - 直播2" tvg-logo="https://cdn.sportnanoapi.com/football/team/68d4b5edf560156939713dd5872a1627.png" group-title="比甲",比甲 拉路维尔 vs SK贝弗伦 - 直播2
-https://hello.ooo0ooo.top/live/4558976.m3u8
-#EXTINF:-1 tvg-id="L216" tvg-name="比甲 拉路维尔 vs SK贝弗伦 - 原声12" tvg-logo="https://cdn.sportnanoapi.com/football/team/68d4b5edf560156939713dd5872a1627.png" group-title="比甲",比甲 拉路维尔 vs SK贝弗伦 - 原声12
-https://pul-tenm.gkykp.com/live/sd-1-4558976.m3u8?txSecret=9e324c4127a3703e7f32c7d98961217c&txTime=6B317F98
-#EXTINF:-1 tvg-id="L818" tvg-name="比甲 拉路维尔 vs SK贝弗伦 - 高清2" tvg-logo="https://cdn.sportnanoapi.com/football/team/68d4b5edf560156939713dd5872a1627.png" group-title="比甲",比甲 拉路维尔 vs SK贝弗伦 - 高清2
-https://hello.ooo0ooo.top/play/4558976.m3u8
-#EXTINF:-1 tvg-id="L1" tvg-name="比甲 标准列日 vs 圣吉罗斯 - 直播1" tvg-logo="https://cdn.sportnanoapi.com/football/team/dcfd6a2671c5c5e09dd83daeb85feff9.png" group-title="比甲",比甲 标准列日 vs 圣吉罗斯 - 直播1
-https://hello.ooo0ooo.top/live/4558971.m3u8
-#EXTINF:-1 tvg-id="L215" tvg-name="比甲 标准列日 vs 圣吉罗斯 - 原声11" tvg-logo="https://cdn.sportnanoapi.com/football/team/dcfd6a2671c5c5e09dd83daeb85feff9.png" group-title="比甲",比甲 标准列日 vs 圣吉罗斯 - 原声11
-https://pul-tenm.gkykp.com/live/sd-1-4558971.m3u8?txSecret=c43be68792e3ad25c05895fd705edeef&txTime=6B317F98
-#EXTINF:-1 tvg-id="L817" tvg-name="比甲 标准列日 vs 圣吉罗斯 - 高清1" tvg-logo="https://cdn.sportnanoapi.com/football/team/dcfd6a2671c5c5e09dd83daeb85feff9.png" group-title="比甲",比甲 标准列日 vs 圣吉罗斯 - 高清1
-https://hello.ooo0ooo.top/play/4558971.m3u8
-#EXTINF:-1 tvg-id="L20" tvg-name="法篮甲 里昂维勒班 vs 第戎 - 直播20" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4660d3b4854deac4eadf6c9212f18f34.png" group-title="法篮甲",法篮甲 里昂维勒班 vs 第戎 - 直播20
-https://hello.ooo0ooo.top/live/3941691.m3u8
-#EXTINF:-1 tvg-id="L214" tvg-name="法篮甲 里昂维勒班 vs 第戎 - 原声10" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4660d3b4854deac4eadf6c9212f18f34.png" group-title="法篮甲",法篮甲 里昂维勒班 vs 第戎 - 原声10
-https://pul-tenm.gkykp.com/live/sd-2-3941691.m3u8?txSecret=c57dbe307edf9ea1e93193d26ca8ac84&txTime=6B317F98
-#EXTINF:-1 tvg-id="L5" tvg-name="英超 纽卡斯尔联 vs 曼城 - 直播5" tvg-logo="https://cdn.sportnanoapi.com/football/team/7d4b8f9a64624fa5bc64080b6f137780.png" group-title="英超",英超 纽卡斯尔联 vs 曼城 - 直播5
-https://hello.ooo0ooo.top/live/4558720.m3u8
-#EXTINF:-1 tvg-id="L217" tvg-name="英超 纽卡斯尔联 vs 曼城 - 原声13" tvg-logo="https://cdn.sportnanoapi.com/football/team/7d4b8f9a64624fa5bc64080b6f137780.png" group-title="英超",英超 纽卡斯尔联 vs 曼城 - 原声13
-https://pul-tenm.gkykp.com/live/hd-en-1-4558720.m3u8?txSecret=b4f446b8618e3a140a6e777fa8b39237&txTime=6B317F98
-#EXTINF:-1 tvg-id="L821" tvg-name="英超 纽卡斯尔联 vs 曼城 - 高清5" tvg-logo="https://cdn.sportnanoapi.com/football/team/7d4b8f9a64624fa5bc64080b6f137780.png" group-title="英超",英超 纽卡斯尔联 vs 曼城 - 高清5
-https://hello.ooo0ooo.top/play/4558720.m3u8
+#EXTINF:-1 tvg-id="R54164_0" tvg-name="12-27 04:00 摩洛超 梅克内斯 vs 玛利比菲斯 (0-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/6b992da9528f0bc780cb842e291ba313.png" group-title="赛事回放",12-27 04:00 摩洛超 梅克内斯 vs 玛利比菲斯 (0-0) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/7fa0fe715001834833969954159/playlist_eof.m3u8?t=6b3086b9&us=e5efafeca8&sign=75fee919a7405df6be44dd0b98fe142b
+#EXTINF:-1 tvg-id="R54163_0" tvg-name="12-27 03:45 比甲 拉路维尔 vs SK贝弗伦 (0-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/68d4b5edf560156939713dd5872a1627.png" group-title="赛事回放",12-27 03:45 比甲 拉路维尔 vs SK贝弗伦 (0-1) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c54637a75001834833834925691/playlist_eof.m3u8?t=6b3086c2&us=626b210f45&sign=820a41ecced76d0dacca5cde7ab8ccfe
+#EXTINF:-1 tvg-id="R54162_0" tvg-name="12-27 03:45 比甲 标准列日 vs 圣吉罗斯 (0-3) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/dcfd6a2671c5c5e09dd83daeb85feff9.png" group-title="赛事回放",12-27 03:45 比甲 标准列日 vs 圣吉罗斯 (0-3) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/126f61095001834833913897714/playlist_eof.m3u8?t=6b3086c2&us=626b210f45&sign=e10494ff94f532248190688809b07299
+#EXTINF:-1 tvg-id="R54255_0" tvg-name="12-27 03:30 法篮甲 里昂维勒班 vs 第戎 (77-86) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/4660d3b4854deac4eadf6c9212f18f34.png" group-title="赛事回放",12-27 03:30 法篮甲 里昂维勒班 vs 第戎 (77-86) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/b7d3eb235001834833960109567/playlist_eof.m3u8?t=6b308600&us=f7da7f8a02&sign=66e6e23d9284f84909438b4e0838a2e7
+#EXTINF:-1 tvg-id="R54254_0" tvg-name="12-27 03:00 德篮甲 维切塔 vs 特力康 (83-78) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ac0b334d6f653224d0d2fe4a8818eac6.png" group-title="赛事回放",12-27 03:00 德篮甲 维切塔 vs 特力康 (83-78) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/f9a60c485001834833781399155/playlist_eof.m3u8?t=6b308625&us=31e472af94&sign=bb32ca0771ea1655a2ae0785cc1347e5
+#EXTINF:-1 tvg-id="R54253_0" tvg-name="12-27 03:00 德篮甲 中央德国 vs 开姆尼茨 (74-87) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ab54982da06d3b4612f3d19eb16ca9e6.png" group-title="赛事回放",12-27 03:00 德篮甲 中央德国 vs 开姆尼茨 (74-87) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/c55592065001834833834930676/playlist_eof.m3u8?t=6b308625&us=31e472af94&sign=58ba9ad5bb0fd7852b68de190f91a9de
+#EXTINF:-1 tvg-id="R54229_0" tvg-name="12-27 02:00 NBA 奇才 vs 开拓者 (123-113) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png" group-title="赛事回放",12-27 02:00 NBA 奇才 vs 开拓者 (123-113) - 高清回放1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/473fe53f5001834833829128342/playlist_eof.m3u8?t=6b30869f&us=3448dad0a2&sign=7e7e8d57309f39e11ea95b3458c680d9
+#EXTINF:-1 tvg-id="R54229_0" tvg-name="12-27 02:00 NBA 奇才 vs 开拓者 (123-113) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png" group-title="赛事回放",12-27 02:00 NBA 奇才 vs 开拓者 (123-113) - 超清中文1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/52cdf9a35001834833907556056/playlist_eof.m3u8?t=6b30869f&us=3448dad0a2&sign=5b6e6f3dc030d03fe5bdef588347c772
+#EXTINF:-1 tvg-id="R54229_0" tvg-name="12-27 02:00 NBA 奇才 vs 开拓者 (123-113) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ac18ecfecac3af349477383866cf8ef5.png" group-title="赛事回放",12-27 02:00 NBA 奇才 vs 开拓者 (123-113) - 超清外语1
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/dc4ee6c15001834833950862380/playlist_eof.m3u8?t=6b30869f&us=3448dad0a2&sign=5b27bc26ad65aed4b4f39134cd7d2825
 #EXTINF:-1 tvg-id="R54161_0" tvg-name="12-27 02:00 摩洛超 马格里布得土安 vs 拉巴特皇家武装 (0-2) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/5574d954eb871121c52d7b9f52a0d2c6.png" group-title="赛事回放",12-27 02:00 摩洛超 马格里布得土安 vs 拉巴特皇家武装 (0-2) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1ff621635001834833951465247/playlist_eof.m3u8?t=6b3074f2&us=e363e7aa03&sign=6ab63da787f0a16beefc941be5115819
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1ff621635001834833951465247/playlist_eof.m3u8?t=6b30869f&us=3448dad0a2&sign=a2e8a149a2280f45355e0912f43f55ee
 #EXTINF:-1 tvg-id="R54160_0" tvg-name="12-27 01:45 苏超 基尔马诺克 vs 流浪者 (1-4) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/5da78e97ba945c99ab2f90ca5ce8f825.png" group-title="赛事回放",12-27 01:45 苏超 基尔马诺克 vs 流浪者 (1-4) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/89e704905001834833959535965/playlist_eof.m3u8?t=6b307448&us=369746a488&sign=4607dd7705d0be424362d1c3bba1dc4b
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/89e704905001834833959535965/playlist_eof.m3u8?t=6b3085b0&us=d5e3dedd52&sign=1c838d37bc886fed5bbe2051295810b8
 #EXTINF:-1 tvg-id="R54251_0" tvg-name="12-27 01:30 德篮甲 路德维希堡 vs 法兰克福 (81-78) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/2b434c60d717f359dc315064848bbf9e.png" group-title="赛事回放",12-27 01:30 德篮甲 路德维希堡 vs 法兰克福 (81-78) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3405ae405001834833958197100/playlist_eof.m3u8?t=6b307482&us=21da678b02&sign=2ca133bede5101f283f63d33dd46a10c
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3405ae405001834833958197100/playlist_eof.m3u8?t=6b308642&us=cbb9be4aef&sign=8985cc5ab58b31105f0c330995ca1912
 #EXTINF:-1 tvg-id="R54250_0" tvg-name="12-27 01:30 土篮超 卡伊罗瓦市 vs 安纳托利亚艾菲斯 (87-93) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/ff7eb693fa86fd7083b96d45271f2d6e.png" group-title="赛事回放",12-27 01:30 土篮超 卡伊罗瓦市 vs 安纳托利亚艾菲斯 (87-93) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/473660ca5001834833907066679/playlist_eof.m3u8?t=6b30747b&us=3b5aa7d1f5&sign=f29ee7793cbe65a872c53e1f6378bfb3
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/473660ca5001834833907066679/playlist_eof.m3u8?t=6b3085ee&us=1f4edc84ab&sign=d379fc93d92056f9721944f42b935798
 #EXTINF:-1 tvg-id="R54249_0" tvg-name="12-27 01:30 法篮甲 罗阿讷 vs 沙隆索恩 (89-85) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/b7dc2f17f8c30e259037a7987ec71d09.png" group-title="赛事回放",12-27 01:30 法篮甲 罗阿讷 vs 沙隆索恩 (89-85) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3a9668e85001834833958433286/playlist_eof.m3u8?t=6b307511&us=688f2896cc&sign=ee92c35f00c129752b4224c725f514ce
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/3a9668e85001834833958433286/playlist_eof.m3u8?t=6b308686&us=cb73c249b3&sign=c0957989ec508c259955b352f2641c75
 #EXTINF:-1 tvg-id="R54248_0" tvg-name="12-27 01:30 法篮甲 巴黎 vs 圣昆廷 (120-92) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/f96bb22cdad391337c9f1a8585b07dcc.png" group-title="赛事回放",12-27 01:30 法篮甲 巴黎 vs 圣昆廷 (120-92) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/116c2a9c5001834833825084306/playlist_eof.m3u8?t=6b30742c&us=e2be955edf&sign=8188f82aa5081950c0e5b4e168f01d66
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/116c2a9c5001834833825084306/playlist_eof.m3u8?t=6b3085c2&us=3230423bff&sign=d9fe1be35bc9a4efce396d1b405d44a6
 #EXTINF:-1 tvg-id="R54154_0" tvg-name="12-27 01:30 英超 赫尔城 vs 利物浦 (1-1) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/3ea224dc0d114b898a52b6bf2c525d29.png" group-title="赛事回放",12-27 01:30 英超 赫尔城 vs 利物浦 (1-1) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/019f19065001834833828477541/playlist_eof.m3u8?t=6b307504&us=6e8e2ff727&sign=d1cf2a0f2a8d8287cc73c2a878f39fb2
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/019f19065001834833828477541/playlist_eof.m3u8?t=6b308673&us=12d033ab27&sign=62d948760f88c14448c559806d52f732
 #EXTINF:-1 tvg-id="R54154_0" tvg-name="12-27 01:30 英超 赫尔城 vs 利物浦 (1-1) - 超清中文1" tvg-logo="https://cdn.sportnanoapi.com/football/team/3ea224dc0d114b898a52b6bf2c525d29.png" group-title="赛事回放",12-27 01:30 英超 赫尔城 vs 利物浦 (1-1) - 超清中文1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/daf56e1a5001834833902913280/playlist_eof.m3u8?t=6b307504&us=6e8e2ff727&sign=a9da951dfc2e895c34189ba46ec04779
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/daf56e1a5001834833902913280/playlist_eof.m3u8?t=6b308673&us=12d033ab27&sign=ad4cc35c1772d50d087705f57731de84
 #EXTINF:-1 tvg-id="R54154_0" tvg-name="12-27 01:30 英超 赫尔城 vs 利物浦 (1-1) - 超清外语1" tvg-logo="https://cdn.sportnanoapi.com/football/team/3ea224dc0d114b898a52b6bf2c525d29.png" group-title="赛事回放",12-27 01:30 英超 赫尔城 vs 利物浦 (1-1) - 超清外语1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a806b71d5001834833922445452/playlist_eof.m3u8?t=6b307504&us=6e8e2ff727&sign=aa9aa72808e6dbe7c29bebd3f5674ce7
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/a806b71d5001834833922445452/playlist_eof.m3u8?t=6b308673&us=12d033ab27&sign=32933306ce4f6792c73c0393689b5b42
 #EXTINF:-1 tvg-id="R54159_0" tvg-name="12-27 01:15 比甲 旧海弗莱鲁汶 vs 韦斯特洛 (0-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/3d0191f6fe1e152222e4b19b3cc9316a.png" group-title="赛事回放",12-27 01:15 比甲 旧海弗莱鲁汶 vs 韦斯特洛 (0-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1ccb66765001834833825540402/playlist_eof.m3u8?t=6b307516&us=769cd18b0d&sign=0246453b22f36d34dc3d80212bcd5d70
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/1ccb66765001834833825540402/playlist_eof.m3u8?t=6b308676&us=5d6c4ab7cf&sign=f785b448bcc8727c6dbdc78e0b1f4da1
 #EXTINF:-1 tvg-id="R54247_0" tvg-name="12-27 00:30 法篮甲 斯特拉斯堡 vs 南锡 (80-72) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/basketball/team/9e7c3404009ce344518cb20c4c4a4e61.png" group-title="赛事回放",12-27 00:30 法篮甲 斯特拉斯堡 vs 南锡 (80-72) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/cb66df635001834833943377622/playlist_eof.m3u8?t=6b30750c&us=6ba22b74d9&sign=f226a8ee8711efe55da4555d74c23458
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/cb66df635001834833943377622/playlist_eof.m3u8?t=6b308656&us=c0a1b984f1&sign=8f155f731ea124e802db53532529a962
 #EXTINF:-1 tvg-id="R54158_0" tvg-name="12-27 00:15 意乙 阿韦利诺 vs 史泰比亚 (6-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/c13f095393414a9222c9969362a07904.png" group-title="赛事回放",12-27 00:15 意乙 阿韦利诺 vs 史泰比亚 (6-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8051d22c5001834833898813780/playlist_eof.m3u8?t=6b307456&us=e0556e3b6d&sign=b6f7d1266efb67d3621a3742c6019274
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/8051d22c5001834833898813780/playlist_eof.m3u8?t=6b3085c2&us=3230423bff&sign=19a959b6c0962a4d7d9c84bb16ea00fd
 #EXTINF:-1 tvg-id="R54157_0" tvg-name="12-27 00:00 摩洛超 托加联合 vs 兹马姆拉 (0-0) - 高清回放1" tvg-logo="https://cdn.sportnanoapi.com/football/team/01d255de45c5cd372b12b94025e7b770.png" group-title="赛事回放",12-27 00:00 摩洛超 托加联合 vs 兹马姆拉 (0-0) - 高清回放1
-https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e66e540c5001834833896821675/playlist_eof.m3u8?t=6b30742d&us=1d2c9c2da6&sign=885d686f0877939c1a932288f16e64ce
+https://hello.ooo0ooo.top/replay/d5ff014avodsgp1302796787/e66e540c5001834833896821675/playlist_eof.m3u8?t=6b3086bd&us=4cd694d583&sign=61bf106fff3791a65da412fae44b1cc6
