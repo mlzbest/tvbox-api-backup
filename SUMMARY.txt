@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261226_051417
+TVBox 接口抓取报告  20261227_040015
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -231,10 +231,10 @@ TVBox 接口抓取报告  20261226_051417
   文件: tvbox/传说.json
   成功URL: http://tjf1100.serv00.net
 
-[俊宇] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[俊宇] okhttp/3.15
+  状态: JSON
+  文件: tvbox/俊宇.json
+  成功URL: http://home.jundie.top:81/top98.json
 
 [clun] okhttp/3.15
   状态: JSON
@@ -276,10 +276,10 @@ TVBox 接口抓取报告  20261226_051417
   文件: None
   成功URL: 
 
-[哈吉米] okhttp/3.15
-  状态: JSON
-  文件: tvbox/哈吉米.json
-  成功URL: https://17264.kstore.space/哈基米.png
+[哈吉米] 
+  状态: FAILED
+  文件: None
+  成功URL: 
 
 [真六] okhttp/3.15
   状态: JSON
