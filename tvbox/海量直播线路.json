@@ -205,12 +205,6 @@
       "source": "裤佬线路"
     },
     {
-      "name": "👖裤佬体育直播",
-      "url": "https://jsnzkpg.de5.net/all.m3u",
-      "ua": "",
-      "source": "裤佬线路"
-    },
-    {
       "name": "直播",
       "url": "http://home.jundie.top:81/Cat/tv/live.txt",
       "ua": "",
@@ -483,6 +477,12 @@
     {
       "name": "线路6",
       "url": "https://7337.kstore.vip/xw/lib/平台直播.txt",
+      "ua": "",
+      "source": "海量直播聚合接口"
+    },
+    {
+      "name": "👖裤佬体育直播",
+      "url": "https://jsnzkpg.de5.net/all.m3u",
       "ua": "",
       "source": "海量直播聚合接口"
     },
