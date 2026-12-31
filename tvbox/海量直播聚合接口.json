@@ -403,6 +403,24 @@
       "source": "星微Vip"
     },
     {
+      "name": "本地live文件",
+      "url": "http://127.0.0.1:9978/file/XYQTVBox/live.txt",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "FMM_IPV6",
+      "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "Kimentanm2线1线",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
       "name": "范明明",
       "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
       "ua": "",
@@ -421,19 +439,19 @@
       "source": "海量直播线路"
     },
     {
-      "name": "虎牙一起看1线1线",
+      "name": "虎牙一起看2线",
       "url": "https://9877.kstore.space/Live/huyayqk.m3u",
       "ua": "okhttp/3.15",
       "source": "海量直播线路"
     },
     {
-      "name": "斗鱼一起看1线1线",
+      "name": "斗鱼一起看2线",
       "url": "https://9877.kstore.space/Live/douyuyqk.m3u",
       "ua": "okhttp/3.15",
       "source": "海量直播线路"
     },
     {
-      "name": "YY轮播1线1线",
+      "name": "YY轮播2线",
       "url": "https://9877.kstore.space/Live/yylunbo.m3u",
       "ua": "okhttp/3.15",
       "source": "海量直播线路"
@@ -457,8 +475,8 @@
       "source": "海量直播线路"
     },
     {
-      "name": "Kimentanm1线1线",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "name": "👖裤佬IPTV直播",
+      "url": "https://iptv.445569.xyz/live.m3u",
       "ua": "",
       "source": "海量直播线路"
     },
@@ -471,18 +489,6 @@
     {
       "name": "Ray",
       "url": "https://github.moeyy.xyz/https://raw.githubusercontent.com/dxawi/0/main/tvlive.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "本地live文件",
-      "url": "http://127.0.0.1:9978/file/XYQTVBox/live.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "FMM_IPV6",
-      "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
       "ua": "",
       "source": "海量直播线路"
     },
@@ -501,12 +507,6 @@
     {
       "name": "fanmingming",
       "url": "https://play.iptv365.org/香雅情/lives/fanmingming.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "👖裤佬IPTV直播",
-      "url": "https://iptv.445569.xyz/live.m3u",
       "ua": "",
       "source": "海量直播线路"
     },
