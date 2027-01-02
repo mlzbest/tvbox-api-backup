@@ -217,6 +217,12 @@
       "source": "周J"
     },
     {
+      "name": "没4K",
+      "url": "https://mpimg.cn/text.php?hash=7265d70b6834cefbddb61bcc2d9c99db",
+      "ua": "",
+      "source": "哈吉米"
+    },
+    {
       "name": "经典电视剧",
       "url": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt",
       "ua": "",
@@ -403,24 +409,6 @@
       "source": "星微Vip"
     },
     {
-      "name": "本地live文件",
-      "url": "http://127.0.0.1:9978/file/XYQTVBox/live.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "FMM_IPV6",
-      "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "Kimentanm2线1线",
-      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
-      "ua": "",
-      "source": "海量直播线路"
-    },
-    {
       "name": "范明明",
       "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
       "ua": "",
@@ -439,19 +427,19 @@
       "source": "海量直播线路"
     },
     {
-      "name": "虎牙一起看2线",
+      "name": "虎牙一起看1线1线",
       "url": "https://9877.kstore.space/Live/huyayqk.m3u",
       "ua": "okhttp/3.15",
       "source": "海量直播线路"
     },
     {
-      "name": "斗鱼一起看2线",
+      "name": "斗鱼一起看1线1线",
       "url": "https://9877.kstore.space/Live/douyuyqk.m3u",
       "ua": "okhttp/3.15",
       "source": "海量直播线路"
     },
     {
-      "name": "YY轮播2线",
+      "name": "YY轮播1线1线",
       "url": "https://9877.kstore.space/Live/yylunbo.m3u",
       "ua": "okhttp/3.15",
       "source": "海量直播线路"
@@ -472,6 +460,24 @@
       "name": "APTV",
       "url": "https://wget.la/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
       "ua": "okhttp/3.15,AptvPlayer/1.4.0",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "Kimentanm1线1线",
+      "url": "https://ghproxy.net/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "本地live文件",
+      "url": "http://127.0.0.1:9978/file/XYQTVBox/live.txt",
+      "ua": "",
+      "source": "海量直播线路"
+    },
+    {
+      "name": "FMM_IPV6",
+      "url": "https://m3u.ibert.me/txt/fmml_ipv6.txt",
+      "ua": "",
       "source": "海量直播线路"
     },
     {
@@ -640,12 +646,6 @@
       "name": "线路11线",
       "url": "https://7337.kstore.vip/xw/lib/综合直播.txt",
       "ua": "bingcha/1.1 (mianfeifenxiang)",
-      "source": "海量直播线路"
-    },
-    {
-      "name": "没4K",
-      "url": "https://mpimg.cn/text.php?hash=7265d70b6834cefbddb61bcc2d9c99db",
-      "ua": "",
       "source": "海量直播线路"
     },
     {
